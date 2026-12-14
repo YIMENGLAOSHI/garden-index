@@ -7,11 +7,11 @@
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
 | [garden-enclosure](https://github.com/yimeng2026/garden-enclosure) | G1 |  | success | 2026-12-14 | - |
-| [garden-memristor](https://github.com/yimeng2026/garden-memristor) | G3 |  | success | 2026-12-10 | - |
-| [garden-nv-char](https://github.com/yimeng2026/garden-nv-char) | G4 |  | unknown | 2026-12-10 | - |
-| [garden-stage-gate](https://github.com/yimeng2026/garden-stage-gate) | G0 |  | success | 2026-12-10 | - |
-| [garden-survey](https://github.com/yimeng2026/garden-survey) | G5 |  | success | 2026-12-10 | - |
-| [garden-vo2](https://github.com/yimeng2026/garden-vo2) | G2 |  | success | 2026-12-10 | - |
+| [garden-memristor](https://github.com/yimeng2026/garden-memristor) | G3 |  | success | 2026-12-14 | - |
+| [garden-nv-char](https://github.com/yimeng2026/garden-nv-char) | G4 |  | success | 2026-12-14 | - |
+| [garden-stage-gate](https://github.com/yimeng2026/garden-stage-gate) | G0 |  | success | 2026-12-14 | - |
+| [garden-survey](https://github.com/yimeng2026/garden-survey) | G5 |  | success | 2026-12-14 | - |
+| [garden-vo2](https://github.com/yimeng2026/garden-vo2) | G2 |  | success | 2026-12-14 | - |
 
 ## H 系 · 协议/软件/模型线（5）
 
@@ -21,7 +21,7 @@
 | [garden-benchmark](https://github.com/yimeng2026/garden-benchmark) | H2 | 忆阻器仿真-实测对齐公开基准集 | success | 2026-12-14 | - |
 | [garden-entropy-protocol](https://github.com/yimeng2026/garden-entropy-protocol) | H1 | 忆阻器熵源/PUF 评估协议与判据（外协执行） | success | 2026-12-14 | - |
 | [garden-gatekeeper](https://github.com/yimeng2026/garden-gatekeeper) | H10 | 代理模型五维验收自动化器 | success | 2026-12-14 | - |
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | H9 | 负结果与零模型公开登记库 | unknown | 2026-12-13 | - |
+| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | H9 | 负结果与零模型公开登记库 | failure | 2026-12-14 | - |
 
 ## I 系 · 领域推广线（4）
 
@@ -29,8 +29,8 @@
 |---|---|---|---|---|---|
 | [garden-claimcheck](https://github.com/yimeng2026/garden-claimcheck) | I2 | 引文-主张完整性核对器 | 千界花园 I 系 | success | 2026-12-14 | - |
 | [garden-matfalsify](https://github.com/yimeng2026/garden-matfalsify) | I1 | 材料假设证伪流水线（FLORA 模式的材料推广） | 千界花园 I 系 | success | 2026-12-14 | - |
-| [garden-qsafe-edge](https://github.com/yimeng2026/garden-qsafe-edge) | I3 | 量子安全边缘部署决策模型 | 千界花园 I 系 | success | 2026-12-10 | - |
-| [garden-sindy-null](https://github.com/yimeng2026/garden-sindy-null) | I6 | 符号回归（SINDy）的代理数据零模型对照协议 | 千界花园 I 系 | success | 2026-12-10 | - |
+| [garden-qsafe-edge](https://github.com/yimeng2026/garden-qsafe-edge) | I3 | 量子安全边缘部署决策模型 | 千界花园 I 系 | success | 2026-12-14 | - |
+| [garden-sindy-null](https://github.com/yimeng2026/garden-sindy-null) | I6 | 符号回归（SINDy）的代理数据零模型对照协议 | 千界花园 I 系 | success | 2026-12-14 | - |
 
 ## J 系 · 证据纪律横向铺开（6）
 
@@ -41,81 +41,81 @@
 | [garden-forecast-null](https://github.com/yimeng2026/garden-forecast-null) | J2 | 预测类主张零模型协议 | 千界花园 J 系 | success | 2026-12-14 | - |
 | [garden-imaging-audit](https://github.com/yimeng2026/garden-imaging-audit) | J6 | 医学影像AI主张可证伪审计协议 | 千界花园 J 系 | success | 2026-12-14 | - |
 | [garden-leakcheck](https://github.com/yimeng2026/garden-leakcheck) | J3 | 数据泄露检查器 | 千界花园 J 系 | success | 2026-12-14 | - |
-| [garden-medfalsify](https://github.com/yimeng2026/garden-medfalsify) | J1 | 医学主张证伪协议（FLORA 模式的医学推广） | 千界花园 J 系 | success | 2026-12-10 | - |
+| [garden-medfalsify](https://github.com/yimeng2026/garden-medfalsify) | J1 | 医学主张证伪协议（FLORA 模式的医学推广） | 千界花园 J 系 | success | 2026-12-14 | - |
 
 ## K 系 · 对照/污染/差距/元审计（4）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
 | [garden-contamination](https://github.com/yimeng2026/garden-contamination) | K2 | LLM 评测污染检查器 | 千界花园 K 系 | success | 2026-12-14 | - |
-| [garden-meta-audit](https://github.com/yimeng2026/garden-meta-audit) | K4 | 元审计调度器（审计其自我审计） | 千界花园 K 系 | unknown | 2026-12-10 | - |
-| [garden-opt-baseline](https://github.com/yimeng2026/garden-opt-baseline) | K1 | 优化/RL 主张的预算对齐对照协议 | 千界花园 K 系 | success | 2026-12-10 | - |
-| [garden-sim2real](https://github.com/yimeng2026/garden-sim2real) | K3 | 仿真器保真度与 sim-to-real 差距量化协议 | 千界花园 K 系 | success | 2026-12-10 | - |
+| [garden-meta-audit](https://github.com/yimeng2026/garden-meta-audit) | K4 | 元审计调度器（审计其自我审计） | 千界花园 K 系 | success | 2026-12-14 | - |
+| [garden-opt-baseline](https://github.com/yimeng2026/garden-opt-baseline) | K1 | 优化/RL 主张的预算对齐对照协议 | 千界花园 K 系 | success | 2026-12-14 | - |
+| [garden-sim2real](https://github.com/yimeng2026/garden-sim2real) | K3 | 仿真器保真度与 sim-to-real 差距量化协议 | 千界花园 K 系 | success | 2026-12-14 | - |
 
 ## 生态（41）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [FLORA](https://github.com/yimeng2026/FLORA) | 生态 |  | unknown | 2026-12-03 | - |
-| [PFE](https://github.com/yimeng2026/PFE) | 生态 |  | failure | 2026-11-28 | - |
-| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 生态 |  | unknown | 2026-12-14 | - |
+| [FLORA](https://github.com/yimeng2026/FLORA) | 生态 |  | unknown | 2026-12-14 | - |
+| [PFE](https://github.com/yimeng2026/PFE) | 生态 |  | unknown | 2026-12-14 | - |
+| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 生态 |  | failure | 2026-12-14 | - |
 | [ai-capsule](https://github.com/yimeng2026/ai-capsule) | 生态 |  | unknown | 2026-12-14 | - |
 | [bloom-scores](https://github.com/yimeng2026/bloom-scores) | 生态 | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）| 千界花园 | success | 2026-12-14 | - |
-| [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) | 生态 |  | unknown | 2026-12-14 | - |
+| [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) | 生态 |  | success | 2026-12-14 | - |
 | [flora-vcell-audit](https://github.com/yimeng2026/flora-vcell-audit) | 生态 |  | unknown | 2026-12-14 | - |
-| [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) | 生态 |  | failure | 2026-11-28 | - |
+| [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) | 生态 |  | unknown | 2026-12-14 | - |
 | [garden-audit-live](https://github.com/yimeng2026/garden-audit-live) | 生态 | 公开文献主张审计试点 | 千界花园 N 系 | success | 2026-12-14 | - |
 | [garden-cases](https://github.com/yimeng2026/garden-cases) | 生态 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、 | success | 2026-12-14 | - |
 | [garden-cea](https://github.com/yimeng2026/garden-cea) | 生态 | 受控环境连续流生物制造迁移研究（平台总论+6领域迁移）| 千界花园 | success | 2026-12-14 | - |
 | [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) | 生态 |  | success | 2026-12-14 | - |
 | [garden-demo](https://github.com/yimeng2026/garden-demo) | 生态 |  | success | 2026-12-14 | - |
 | [garden-device-briefs](https://github.com/yimeng2026/garden-device-briefs) | 生态 | 自供能器件专利交底书（公开模板，账号不持权）| 千界花园 | failure | 2026-12-14 | - |
-| [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 |  | success | 2026-12-02 | - |
-| [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) | 生态 |  | success | 2026-12-10 | - |
+| [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 |  | unknown | 2026-12-14 | - |
+| [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) | 生态 |  | unknown | 2026-12-14 | - |
 | [garden-feasibility](https://github.com/yimeng2026/garden-feasibility) | 生态 | 24 条线可行性评分矩阵 | 千界花园 N 系 | success | 2026-12-14 | - |
 | [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | auto-generated catalog | unknown | 2026-12-14 | - |
 | [garden-openbim-adapter](https://github.com/yimeng2026/garden-openbim-adapter) | 生态 | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议 | | success | 2026-12-14 | - |
-| [garden-opendata-test](https://github.com/yimeng2026/garden-opendata-test) | 生态 | 公开数据零模型实测 | 千界花园 N 系 | success | 2026-12-11 | - |
-| [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) | 生态 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座  | success | 2026-12-10 | - |
-| [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 |  | success | 2026-12-13 | - |
-| [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) | 生态 |  | success | 2026-12-11 | - |
-| [garden-simulator](https://github.com/yimeng2026/garden-simulator) | 生态 |  | success | 2026-12-11 | - |
-| [garden-templates](https://github.com/yimeng2026/garden-templates) | 生态 |  | success | 2026-12-12 | - |
-| [garden-widgets](https://github.com/yimeng2026/garden-widgets) | 生态 |  | success | 2026-11-28 | - |
-| [garden-xai-falsify](https://github.com/yimeng2026/garden-xai-falsify) | 生态 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否 | success | 2026-12-10 | - |
-| [node-chwirut-holdout](https://github.com/yimeng2026/node-chwirut-holdout) | 生态 |  | unknown | 2026-12-03 | - |
-| [node-fatigue-surrogate](https://github.com/yimeng2026/node-fatigue-surrogate) | 生态 |  | unknown | 2026-12-03 | - |
-| [observer-method-gardener](https://github.com/yimeng2026/observer-method-gardener) | 生态 |  | unknown | 2026-11-28 | - |
-| [scale-origination-killtest](https://github.com/yimeng2026/scale-origination-killtest) | 生态 |  | unknown | 2026-12-11 | - |
-| [sylva-cnf-theory](https://github.com/yimeng2026/sylva-cnf-theory) | 生态 |  | unknown | 2026-12-02 | - |
-| [sylva-ctia](https://github.com/yimeng2026/sylva-ctia) | 生态 |  | unknown | 2026-12-11 | - |
-| [sylva-papers](https://github.com/yimeng2026/sylva-papers) | 生态 |  | unknown | 2026-12-02 | - |
-| [sylva-proven-corpus](https://github.com/yimeng2026/sylva-proven-corpus) | 生态 |  | unknown | 2026-12-02 | - |
-| [sylva-sfra](https://github.com/yimeng2026/sylva-sfra) | 生态 |  | unknown | 2026-12-11 | - |
-| [sylva-sva](https://github.com/yimeng2026/sylva-sva) | 生态 |  | unknown | 2026-12-11 | - |
-| [sylva-vea](https://github.com/yimeng2026/sylva-vea) | 生态 |  | unknown | 2026-12-11 | - |
-| [toe-verification](https://github.com/yimeng2026/toe-verification) | 生态 |  | unknown | 2026-12-02 | - |
+| [garden-opendata-test](https://github.com/yimeng2026/garden-opendata-test) | 生态 | 公开数据零模型实测 | 千界花园 N 系 | success | 2026-12-14 | - |
+| [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) | 生态 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座  | success | 2026-12-14 | - |
+| [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 |  | success | 2026-12-14 | - |
+| [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) | 生态 |  | success | 2026-12-14 | - |
+| [garden-simulator](https://github.com/yimeng2026/garden-simulator) | 生态 |  | success | 2026-12-14 | - |
+| [garden-templates](https://github.com/yimeng2026/garden-templates) | 生态 |  | success | 2026-12-14 | - |
+| [garden-widgets](https://github.com/yimeng2026/garden-widgets) | 生态 |  | unknown | 2026-12-14 | - |
+| [garden-xai-falsify](https://github.com/yimeng2026/garden-xai-falsify) | 生态 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否 | success | 2026-12-14 | - |
+| [node-chwirut-holdout](https://github.com/yimeng2026/node-chwirut-holdout) | 生态 |  | unknown | 2026-12-14 | - |
+| [node-fatigue-surrogate](https://github.com/yimeng2026/node-fatigue-surrogate) | 生态 |  | unknown | 2026-12-14 | - |
+| [observer-method-gardener](https://github.com/yimeng2026/observer-method-gardener) | 生态 |  | unknown | 2026-12-14 | - |
+| [scale-origination-killtest](https://github.com/yimeng2026/scale-origination-killtest) | 生态 |  | unknown | 2026-12-14 | - |
+| [sylva-cnf-theory](https://github.com/yimeng2026/sylva-cnf-theory) | 生态 |  | unknown | 2026-12-14 | - |
+| [sylva-ctia](https://github.com/yimeng2026/sylva-ctia) | 生态 |  | unknown | 2026-12-14 | - |
+| [sylva-papers](https://github.com/yimeng2026/sylva-papers) | 生态 |  | unknown | 2026-12-14 | - |
+| [sylva-proven-corpus](https://github.com/yimeng2026/sylva-proven-corpus) | 生态 |  | unknown | 2026-12-14 | - |
+| [sylva-sfra](https://github.com/yimeng2026/sylva-sfra) | 生态 |  | unknown | 2026-12-14 | - |
+| [sylva-sva](https://github.com/yimeng2026/sylva-sva) | 生态 |  | unknown | 2026-12-14 | - |
+| [sylva-vea](https://github.com/yimeng2026/sylva-vea) | 生态 |  | unknown | 2026-12-14 | - |
+| [toe-verification](https://github.com/yimeng2026/toe-verification) | 生态 |  | unknown | 2026-12-14 | - |
 | [urban-rural-cluster-sim](https://github.com/yimeng2026/urban-rural-cluster-sim) | 生态 |  | success | 2026-12-14 | - |
-| [yimeng2026](https://github.com/yimeng2026/yimeng2026) | 生态 |  | unknown | 2026-12-11 | - |
+| [yimeng2026](https://github.com/yimeng2026/yimeng2026) | 生态 |  | unknown | 2026-12-14 | - |
 
 ## 生态与工具仓（非研究线）
 
 - [FLORA](https://github.com/yimeng2026/FLORA) — FLORA · Language-Prior Guided Biomolecular Sampling (LPG-BS)（CI=unknown）
-- [PFE](https://github.com/yimeng2026/PFE) — PFE（Precision Fitting Engineering，精密拟合工程）是 TOE-SYLVA 中为代理模型（（CI=failure）
-- [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) — 可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。（CI=unknown）
+- [PFE](https://github.com/yimeng2026/PFE) — PFE（Precision Fitting Engineering，精密拟合工程）是 TOE-SYLVA 中为代理模型（（CI=unknown）
+- [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) — 可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。（CI=failure）
 - [ai-capsule](https://github.com/yimeng2026/ai-capsule) — AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件（CI=unknown）
 - [bloom-scores](https://github.com/yimeng2026/bloom-scores) — Bloom Scores | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）| 千界花园（CI=success）
-- [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) — 千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提供 Next.js 研究 API（CI=unknown）
+- [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) — 千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提供 Next.js 研究 API（CI=success）
 - [flora-vcell-audit](https://github.com/yimeng2026/flora-vcell-audit) — VCIA: falsifiable third-party audit of virtual-cell models (（CI=unknown）
-- [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) — 前沿共生计划：全球 AI for Science 项目目录、证据分级、互补协作与可复现验证。（CI=failure）
+- [frontier-breakthrough](https://github.com/yimeng2026/frontier-breakthrough) — 前沿共生计划：全球 AI for Science 项目目录、证据分级、互补协作与可复现验证。（CI=unknown）
 - [garden-audit-live](https://github.com/yimeng2026/garden-audit-live) — N3 | 公开文献主张审计试点 | 千界花园 N 系（CI=success）
 - [garden-cases](https://github.com/yimeng2026/garden-cases) — M2 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、根因与修复，公开教学 （CI=success）
 - [garden-cea](https://github.com/yimeng2026/garden-cea) — CEA | 受控环境连续流生物制造迁移研究（平台总论+6领域迁移）| 千界花园（CI=success）
 - [garden-crosswalk](https://github.com/yimeng2026/garden-crosswalk) — 跨线映射表：数据/判据/失效模式/契约在 27 条线之间的精确对应关系（CI=success）
 - [garden-demo](https://github.com/yimeng2026/garden-demo) — 端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计（CI=success）
 - [garden-device-briefs](https://github.com/yimeng2026/garden-device-briefs) — P1-P6 | 自供能器件专利交底书（公开模板，账号不持权）| 千界花园（CI=failure）
-- [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) — Auditable offline-first reliability, world-state, evaluation（CI=success）
-- [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=success）
+- [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) — Auditable offline-first reliability, world-state, evaluation（CI=unknown）
+- [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=unknown）
 - [garden-feasibility](https://github.com/yimeng2026/garden-feasibility) — N1 | 24 条线可行性评分矩阵 | 千界花园 N 系（CI=success）
 - [garden-index](https://github.com/yimeng2026/garden-index) — 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog（CI=unknown）
 - [garden-openbim-adapter](https://github.com/yimeng2026/garden-openbim-adapter) — BIM-IR | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议 | 千界花园（CI=success）
@@ -125,7 +125,7 @@
 - [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=success）
 - [garden-simulator](https://github.com/yimeng2026/garden-simulator) — 工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论（CI=success）
 - [garden-templates](https://github.com/yimeng2026/garden-templates) — 领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板（CI=success）
-- [garden-widgets](https://github.com/yimeng2026/garden-widgets) — Auditable research widgets, static evidence snapshots, and t（CI=success）
+- [garden-widgets](https://github.com/yimeng2026/garden-widgets) — Auditable research widgets, static evidence snapshots, and t（CI=unknown）
 - [garden-xai-falsify](https://github.com/yimeng2026/garden-xai-falsify) — M3 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定 | 千界花园 M（CI=success）
 - [node-chwirut-holdout](https://github.com/yimeng2026/node-chwirut-holdout) — 生态L2真数据金标准节点：NIST Chwirut2 留出协议的独立stdlib复现（双通道+负对照+拟前冻结）（CI=unknown）
 - [node-fatigue-surrogate](https://github.com/yimeng2026/node-fatigue-surrogate) — SID v2 生态首个 L2 工程域金标准节点：结构疲劳寿命 surrogate 的可复算验证（拟合/留出复算/负对照/（CI=unknown）

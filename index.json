@@ -5,7 +5,7 @@
   "series": "生态",
   "description": "FLORA · Language-Prior Guided Biomolecular Sampling (LPG-BS) — 语言先验→可微势能→可审计采样；TOE-SYLVA 的形式化脊柱与千界花园的生化新枝。",
   "ci": "unknown",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -13,8 +13,8 @@
   "code": "生态",
   "series": "生态",
   "description": "PFE（Precision Fitting Engineering，精密拟合工程）是 TOE-SYLVA 中为代理模型（Surrogate Model）建立的完整工程方法论体系。它的核心定位不是物理理论，而是工程工具——专门解决「如何用拟合模型安全、可信、可部署地替代昂贵仿真或真实实验」。",
-  "ci": "failure",
-  "pushed_at": "2026-11-28",
+  "ci": "unknown",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -22,7 +22,7 @@
   "code": "生态",
   "series": "生态",
   "description": "可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。",
-  "ci": "unknown",
+  "ci": "failure",
   "pushed_at": "2026-12-14",
   "patent": "-"
  },
@@ -49,7 +49,7 @@
   "code": "生态",
   "series": "生态",
   "description": "千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提供 Next.js 研究 API 与 Express 编排后端，覆盖研究任务、工作流、知识库、证据与审计。",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-14",
   "patent": "-"
  },
@@ -67,8 +67,8 @@
   "code": "生态",
   "series": "生态",
   "description": "前沿共生计划：全球 AI for Science 项目目录、证据分级、互补协作与可复现验证。",
-  "ci": "failure",
-  "pushed_at": "2026-11-28",
+  "ci": "unknown",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -175,8 +175,8 @@
   "code": "生态",
   "series": "生态",
   "description": "Auditable offline-first reliability, world-state, evaluation and research-evidence adapters for BloomBloomGarden",
-  "ci": "success",
-  "pushed_at": "2026-12-02",
+  "ci": "unknown",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -202,8 +202,8 @@
   "code": "生态",
   "series": "生态",
   "description": "已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）",
-  "ci": "success",
-  "pushed_at": "2026-12-10",
+  "ci": "unknown",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -284,7 +284,7 @@
   "series": "J",
   "description": "J1 | 医学主张证伪协议（FLORA 模式的医学推广） | 千界花园 J 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -293,7 +293,7 @@
   "series": "G",
   "description": "G3 氧化物忆阻器模拟突触：形成窗口→统计状态数→保持与读干扰→STDP 判据与零对照→阵列串扰；仿真侧用 aihwkit/MemTorch 先行",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -301,8 +301,8 @@
   "code": "K4",
   "series": "K",
   "description": "K4 | 元审计调度器（审计其自我审计） | 千界花园 K 系",
-  "ci": "unknown",
-  "pushed_at": "2026-12-10",
+  "ci": "success",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -310,8 +310,8 @@
   "code": "H9",
   "series": "H",
   "description": "H9 | 负结果与零模型公开登记库",
-  "ci": "unknown",
-  "pushed_at": "2026-12-13",
+  "ci": "failure",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -319,8 +319,8 @@
   "code": "G4",
   "series": "G",
   "description": "G4 NV 量子辅助表征：校准线→正向模型→伪影分离→不可测清单；为 G2/G3 提供测量服务",
-  "ci": "unknown",
-  "pushed_at": "2026-12-10",
+  "ci": "success",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -338,7 +338,7 @@
   "series": "生态",
   "description": "N2 | 公开数据零模型实测 | 千界花园 N 系",
   "ci": "success",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -347,7 +347,7 @@
   "series": "K",
   "description": "K1 | 优化/RL 主张的预算对齐对照协议 | 千界花园 K 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -356,7 +356,7 @@
   "series": "生态",
   "description": "M1 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座 | 千界花园 M 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -365,7 +365,7 @@
   "series": "I",
   "description": "I3 | 量子安全边缘部署决策模型 | 千界花园 I 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -374,7 +374,7 @@
   "series": "生态",
   "description": "花园自身运营登记：34 仓状态机、依赖需求、可开工判定",
   "ci": "success",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -383,7 +383,7 @@
   "series": "生态",
   "description": "已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）",
   "ci": "success",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -392,7 +392,7 @@
   "series": "K",
   "description": "K3 | 仿真器保真度与 sim-to-real 差距量化协议 | 千界花园 K 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -401,7 +401,7 @@
   "series": "生态",
   "description": "工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论",
   "ci": "success",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -410,7 +410,7 @@
   "series": "I",
   "description": "I6 | 符号回归（SINDy）的代理数据零模型对照协议 | 千界花园 I 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -419,7 +419,7 @@
   "series": "G",
   "description": "G0 阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部花园研究线的公共契约层",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -428,7 +428,7 @@
   "series": "G",
   "description": "G5 前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园研究线",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -437,7 +437,7 @@
   "series": "生态",
   "description": "领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板",
   "ci": "success",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -446,7 +446,7 @@
   "series": "G",
   "description": "G2 VO₂ 动态开关：电触发 vs 热触发三项判别；薄膜基线→器件→循环失效，逐段阶段门",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -454,8 +454,8 @@
   "code": "生态",
   "series": "生态",
   "description": "Auditable research widgets, static evidence snapshots, and the headless BloomBloomGarden adapter.",
-  "ci": "success",
-  "pushed_at": "2026-11-28",
+  "ci": "unknown",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -464,7 +464,7 @@
   "series": "生态",
   "description": "M3 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定 | 千界花园 M 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -473,7 +473,7 @@
   "series": "生态",
   "description": "生态L2真数据金标准节点：NIST Chwirut2 留出协议的独立stdlib复现（双通道+负对照+拟前冻结）",
   "ci": "unknown",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -482,7 +482,7 @@
   "series": "生态",
   "description": "SID v2 生态首个 L2 工程域金标准节点：结构疲劳寿命 surrogate 的可复算验证（拟合/留出复算/负对照/过拟合探针，stdlib，测试通过）。MIT。缺真实S-N数据，当前判 Indicator。",
   "ci": "unknown",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -491,7 +491,7 @@
   "series": "生态",
   "description": "Source-aware method cards and evidence-boundary tests for the Kimi garden theory-development workflow.",
   "ci": "unknown",
-  "pushed_at": "2026-11-28",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -500,7 +500,7 @@
   "series": "生态",
   "description": "窄可证伪 pilot：把 TOE-SYLVA framework/09 的 M_W“涌现推导”判成拟合（Lean 无公理定理 + 可复算负对照）。MIT。",
   "ci": "unknown",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -509,7 +509,7 @@
   "series": "生态",
   "description": "TOE-SYLVA 拆分：CNF/质空论思辨理论 corpus（量子引力/GUT/SUSY/暗部门 + CNF 跨域应用）。启发层，非已证。",
   "ci": "unknown",
-  "pushed_at": "2026-12-02",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -518,7 +518,7 @@
   "series": "生态",
   "description": "CTIA - Clinical Trial Integrity Audit: falsifiable, confound-controlled, base-rate-aware trial auditing platform",
   "ci": "unknown",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -527,7 +527,7 @@
   "series": "生态",
   "description": "TOE-SYLVA 拆分：论文/投稿/审计 corpus + papers<->Lean 血缘登记。",
   "ci": "unknown",
-  "pushed_at": "2026-12-02",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -536,7 +536,7 @@
   "series": "生态",
   "description": "TOE-SYLVA 拆分：28.8 万 SYLVA_Proven* 批量平凡定理语料 + 生成器源码，作反向蒸馏/压力测试基准。",
   "ci": "unknown",
-  "pushed_at": "2026-12-02",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -545,7 +545,7 @@
   "series": "生态",
   "description": "SFRA - Statistical Forensics Reliability Audit: falsifiable evaluation of GRIM/statcheck-style deterministic data-integrity forensics on retracted vs clean RCTs",
   "ci": "unknown",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -554,7 +554,7 @@
   "series": "生态",
   "description": "SVA - Splicing Variant Audit: falsifiable third-party audit of splice-variant predictors (base-rate aware, position-baseline anchored). RIA layer 6. CPU-only, no model weights redistributed.",
   "ci": "unknown",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -563,7 +563,7 @@
   "series": "生态",
   "description": "VEA - Variant Effect Audit: falsifiable third-party audit of variant effect predictors (ProteinGym/ClinVar), RIA layer 5. CPU-only, base-rate aware.",
   "ci": "unknown",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -572,7 +572,7 @@
   "series": "生态",
   "description": "TOE-SYLVA 拆分：真实证明率仪表盘 / 血缘校验 / 诚实审计 / 数值验证工具集（零依赖）。",
   "ci": "unknown",
-  "pushed_at": "2026-12-02",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -590,7 +590,7 @@
   "series": "生态",
   "description": "一梦的研究门户：TOE-SYLVA → PFE 理论线，BloomBloomGarden 工程线与卫星仓索引、在线入口与当前阶段",
   "ci": "unknown",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  }
 ]
