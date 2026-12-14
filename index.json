@@ -22,8 +22,8 @@
   "code": "生态",
   "series": "生态",
   "description": "可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。",
-  "ci": "failure",
-  "pushed_at": "2026-12-12",
+  "ci": "unknown",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -32,7 +32,7 @@
   "series": "生态",
   "description": "AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件",
   "ci": "unknown",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -40,8 +40,8 @@
   "code": "生态",
   "series": "生态",
   "description": "Bloom Scores | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）| 千界花园",
-  "ci": "unknown",
-  "pushed_at": "2026-12-12",
+  "ci": "success",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -49,8 +49,8 @@
   "code": "生态",
   "series": "生态",
   "description": "千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提供 Next.js 研究 API 与 Express 编排后端，覆盖研究任务、工作流、知识库、证据与审计。",
-  "ci": "success",
-  "pushed_at": "2026-12-11",
+  "ci": "unknown",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -59,7 +59,7 @@
   "series": "生态",
   "description": "VCIA: falsifiable third-party audit of virtual-cell models (CellGemma/State/scGPT/...) using matched-null + base-rate + pre-registered KILL. Builds ON Apache/MIT open models; does not clone them.",
   "ci": "unknown",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -77,7 +77,7 @@
   "series": "H",
   "description": "H11 | 冷归档介质成本-可靠性决策模型",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -86,7 +86,7 @@
   "series": "生态",
   "description": "N3 | 公开文献主张审计试点 | 千界花园 N 系",
   "ci": "success",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -95,7 +95,7 @@
   "series": "J",
   "description": "J4 | 基率平原检查器（SID-F8 机械化） | 千界花园 J 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -104,7 +104,7 @@
   "series": "H",
   "description": "H2 | 忆阻器仿真-实测对齐公开基准集",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -113,7 +113,7 @@
   "series": "生态",
   "description": "M2 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、根因与修复，公开教学 | 千界花园 M 系",
   "ci": "success",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -121,8 +121,8 @@
   "code": "生态",
   "series": "生态",
   "description": "CEA | 受控环境连续流生物制造迁移研究（平台总论+6领域迁移）| 千界花园",
-  "ci": "unknown",
-  "pushed_at": "2026-12-12",
+  "ci": "success",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -131,7 +131,7 @@
   "series": "I",
   "description": "I2 | 引文-主张完整性核对器 | 千界花园 I 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -140,7 +140,7 @@
   "series": "K",
   "description": "K2 | LLM 评测污染检查器 | 千界花园 K 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -149,7 +149,7 @@
   "series": "生态",
   "description": "跨线映射表：数据/判据/失效模式/契约在 27 条线之间的精确对应关系",
   "ci": "success",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -158,7 +158,7 @@
   "series": "生态",
   "description": "端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计",
   "ci": "success",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -166,8 +166,8 @@
   "code": "生态",
   "series": "生态",
   "description": "P1-P6 | 自供能器件专利交底书（公开模板，账号不持权）| 千界花园",
-  "ci": "unknown",
-  "pushed_at": "2026-12-12",
+  "ci": "failure",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -185,7 +185,7 @@
   "series": "G",
   "description": "G1 复合封装便携存储样机：合成热源法迭代热结构 + 分级跌落 + 数据哈希校验；含 HAMR 采购验证工作包",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -194,7 +194,7 @@
   "series": "H",
   "description": "H1 | 忆阻器熵源/PUF 评估协议与判据（外协执行）",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -212,7 +212,7 @@
   "series": "J",
   "description": "J5 | 可证伪声明格式（FCF）· 统一 schema | 千界花园 J 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -221,7 +221,7 @@
   "series": "生态",
   "description": "N1 | 24 条线可行性评分矩阵 | 千界花园 N 系",
   "ci": "success",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -230,7 +230,7 @@
   "series": "J",
   "description": "J2 | 预测类主张零模型协议 | 千界花园 J 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -239,7 +239,7 @@
   "series": "H",
   "description": "H10 | 代理模型五维验收自动化器",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -248,7 +248,7 @@
   "series": "J",
   "description": "J6 | 医学影像AI主张可证伪审计协议 | 千界花园 J 系",
   "ci": "success",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -257,7 +257,7 @@
   "series": "生态",
   "description": "千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog",
   "ci": "unknown",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -266,7 +266,7 @@
   "series": "J",
   "description": "J3 | 数据泄露检查器 | 千界花园 J 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -275,7 +275,7 @@
   "series": "I",
   "description": "I1 | 材料假设证伪流水线（FLORA 模式的材料推广） | 千界花园 I 系",
   "ci": "success",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -301,7 +301,7 @@
   "code": "K4",
   "series": "K",
   "description": "K4 | 元审计调度器（审计其自我审计） | 千界花园 K 系",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-10",
   "patent": "-"
  },
@@ -310,8 +310,8 @@
   "code": "H9",
   "series": "H",
   "description": "H9 | 负结果与零模型公开登记库",
-  "ci": "failure",
-  "pushed_at": "2026-12-12",
+  "ci": "unknown",
+  "pushed_at": "2026-12-13",
   "patent": "-"
  },
  {
@@ -319,8 +319,17 @@
   "code": "G4",
   "series": "G",
   "description": "G4 NV 量子辅助表征：校准线→正向模型→伪影分离→不可测清单；为 G2/G3 提供测量服务",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-10",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/garden-openbim-adapter",
+  "code": "生态",
+  "series": "生态",
+  "description": "BIM-IR | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议 | 千界花园",
+  "ci": "success",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
@@ -365,7 +374,7 @@
   "series": "生态",
   "description": "花园自身运营登记：34 仓状态机、依赖需求、可开工判定",
   "ci": "success",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "patent": "-"
  },
  {
@@ -428,7 +437,7 @@
   "series": "生态",
   "description": "领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板",
   "ci": "success",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-12",
   "patent": "-"
  },
  {
@@ -572,7 +581,7 @@
   "series": "生态",
   "description": "城乡发展模式层级组合与城市群动态仿真：模型 + 全网实证验证与阈值修正（Myrdal-Hirschman / 新安江 / 撤点并校 / 收缩城市 / 韧性网络）",
   "ci": "success",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-14",
   "patent": "-"
  },
  {
