@@ -1,5 +1,10 @@
 # garden-index · 千界花园全花园目录（自动生成）
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 35 次提交 · **门户与治理**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 [L index / INDEX.md](INDEX.md) 由 `tools/build_index.py` 每周自动重建：
 抓取全部 garden 仓 → 按系列（G/H/I/J/K/生态）分组 → 编号/定位/CI/最近推送/专利判定。
 
@@ -17,4 +22,17 @@ CI 每周自动重建并提交（公开数据，无需密钥）。
 
 ---
 
-**花园运营层**：[状态登记](https://github.com/yimeng2026/garden-registry) · [证据链](https://github.com/yimeng2026/garden-evidence-chain) · [自我审计](https://github.com/yimeng2026/garden-self-audit) · [总索引](https://github.com/yimeng2026/garden-index)
+## 仓库档案
+
+| 项 | 值 |
+|---|---|
+| 一句话定位 | 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog |
+| 所属体系 | 门户与治理 |
+| 主语言 | Python |
+| 提交 / 最近推送 | 35 次提交 / 2026-12-12 |
+| 当前状态 | 🟢 活跃 |
+| 根目录内容 | `INDEX.md` `LICENSE/` `NOTICE.md` `docs/` `index.json` `tools/` |
+
+> 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
+
+**花园运营层**：[状态登记](https://github.com/yimeng2026/garden-registry) · [证据链（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [自我审计（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [总索引](https://github.com/yimeng2026/garden-index)
