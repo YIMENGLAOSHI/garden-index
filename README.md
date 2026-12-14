@@ -31,7 +31,7 @@ CI 每周自动重建并提交（公开数据，无需密钥）。
 | 主语言 | Python |
 | 提交 / 最近推送 | 35 次提交 / 2026-12-12 |
 | 当前状态 | 🟢 活跃 |
-| 根目录内容 | `INDEX.md` `LICENSE/` `NOTICE.md` `docs/` `index.json` `tools/` |
+| 根目录内容 | `INDEX.md` `LICENSE` `NOTICE.md` `docs/` `index.json` `tools/` |
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
