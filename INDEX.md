@@ -29,7 +29,7 @@
 |---|---|---|---|---|---|
 | [garden-claimcheck](https://github.com/yimeng2026/garden-claimcheck) | I2 | 引文-主张完整性核对器 | 千界花园 I 系 | success | 2026-12-14 | - |
 | [garden-matfalsify](https://github.com/yimeng2026/garden-matfalsify) | I1 | 材料假设证伪流水线（FLORA 模式的材料推广） | 千界花园 I 系 | success | 2026-12-14 | - |
-| [garden-qsafe-edge](https://github.com/yimeng2026/garden-qsafe-edge) | I3 | 量子安全边缘部署决策模型 | 千界花园 I 系 | success | 2026-12-14 | - |
+| [garden-qsafe-edge](https://github.com/yimeng2026/garden-qsafe-edge) | I3 | 量子安全边缘部署决策模型 | 千界花园 I 系 | unknown | 2026-12-14 | - |
 | [garden-sindy-null](https://github.com/yimeng2026/garden-sindy-null) | I6 | 符号回归（SINDy）的代理数据零模型对照协议 | 千界花园 I 系 | success | 2026-12-14 | - |
 
 ## J 系 · 证据纪律横向铺开（6）
@@ -77,7 +77,7 @@
 | [garden-openbim-adapter](https://github.com/yimeng2026/garden-openbim-adapter) | 生态 | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议 | | success | 2026-12-14 | - |
 | [garden-opendata-test](https://github.com/yimeng2026/garden-opendata-test) | 生态 | 公开数据零模型实测 | 千界花园 N 系 | success | 2026-12-14 | - |
 | [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) | 生态 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座  | success | 2026-12-14 | - |
-| [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 |  | success | 2026-12-14 | - |
+| [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 |  | unknown | 2026-12-14 | - |
 | [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) | 生态 |  | success | 2026-12-14 | - |
 | [garden-simulator](https://github.com/yimeng2026/garden-simulator) | 生态 |  | success | 2026-12-14 | - |
 | [garden-templates](https://github.com/yimeng2026/garden-templates) | 生态 |  | success | 2026-12-14 | - |
@@ -121,7 +121,7 @@
 - [garden-openbim-adapter](https://github.com/yimeng2026/garden-openbim-adapter) — BIM-IR | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议 | 千界花园（CI=success）
 - [garden-opendata-test](https://github.com/yimeng2026/garden-opendata-test) — N2 | 公开数据零模型实测 | 千界花园 N 系（CI=success）
 - [garden-pipeline](https://github.com/yimeng2026/garden-pipeline) — M1 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座 | 千界花园 M 系（CI=success）
-- [garden-registry](https://github.com/yimeng2026/garden-registry) — 花园自身运营登记：34 仓状态机、依赖需求、可开工判定（CI=success）
+- [garden-registry](https://github.com/yimeng2026/garden-registry) — 花园自身运营登记：34 仓状态机、依赖需求、可开工判定（CI=unknown）
 - [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=success）
 - [garden-simulator](https://github.com/yimeng2026/garden-simulator) — 工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论（CI=success）
 - [garden-templates](https://github.com/yimeng2026/garden-templates) — 领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板（CI=success）

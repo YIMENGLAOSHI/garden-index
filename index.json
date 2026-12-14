@@ -364,7 +364,7 @@
   "code": "I3",
   "series": "I",
   "description": "I3 | 量子安全边缘部署决策模型 | 千界花园 I 系",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-14",
   "patent": "-"
  },
@@ -373,7 +373,7 @@
   "code": "生态",
   "series": "生态",
   "description": "花园自身运营登记：34 仓状态机、依赖需求、可开工判定",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-14",
   "patent": "-"
  },
