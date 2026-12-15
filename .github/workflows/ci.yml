@@ -1,0 +1,20 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: python compile
+        run: python -m compileall -q tools
+      - name: index artifacts integrity
+        run: |
+          python - <<'PY'
+          import json
+          json.load(open("index.json", encoding="utf-8"))
+          text = open("INDEX.md", encoding="utf-8").read()
+          assert text.strip(), "INDEX.md is empty"
+          print("index artifacts OK")
+          PY
