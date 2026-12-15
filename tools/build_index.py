@@ -10,7 +10,7 @@ import base64
 import json
 import os
 import re
-import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -18,7 +18,10 @@ import urllib.request
 API = "https://api.github.com"
 SERIES = {"G": "G 系 · 硬件研究线（已结项）", "H": "H 系 · 协议/软件/模型线",
           "I": "I 系 · 领域推广线", "J": "J 系 · 证据纪律横向铺开",
-          "K": "K 系 · 对照/污染/差距/元审计"}
+          "K": "K 系 · 对照/污染/差距/元审计", "M": "M 系 · 方法/公共底座线",
+          "N": "N 系 · 验证线", "P": "P 系 · 器件线"}
+ORDER = ["G", "H", "I", "J", "K", "M", "N", "P", "生态"]
+CODE_RE = re.compile(r"^([GHIJKMNP])(\d+(?:-[A-Z]?\d+)?)\b")
 
 
 def _get(url, token=None):
@@ -34,14 +37,23 @@ def _get(url, token=None):
             if e.code == 404:
                 return None
             last = "HTTP %d" % e.code
-            import time as t
-            t.sleep(5)
+            time.sleep(5)
         except Exception as e:
             last = "%s: %s" % (type(e).__name__, str(e)[:60])
-            import time as t
-            t.sleep(5)
+            time.sleep(5)
     raise SystemExit("network failed after retries (%s): %s" % (last, req.full_url))
-    raise SystemExit("network failed: %s" % url)
+
+
+def clean_desc(desc):
+    """去编号前缀与「| 千界花园 …」尾缀，压平空白；表格单元由 cell() 负责转义。"""
+    d = " ".join((desc or "").split())
+    d = re.sub(r"^[A-Z]\d+(?:-[A-Z]?\d+)?\s*(?:\|\s*|\s+)", "", d)
+    d = re.sub(r"\s*\|\s*千界花园[^|]*$", "", d)
+    return d.strip()
+
+
+def cell(text):
+    return (text or "").replace("|", "\\|")
 
 
 def main():
@@ -54,6 +66,8 @@ def main():
     repos, page = [], 1
     while True:
         batch = _get("%s/users/%s/repos?per_page=100&page=%d" % (API, a.owner, page), a.token)
+        if not batch:
+            break
         repos += batch
         if len(batch) < 100:
             break
@@ -71,17 +85,21 @@ def main():
             return False
     extra = [r for r in repos_all if r["name"] not in {x["name"] for x in repos} and _in_family(r)]
     repos += extra
-    repos.sort(key=lambda r: r["name"])
+    seen, uniq = set(), []
+    for r in sorted(repos, key=lambda r: r["name"]):
+        if r["name"] in seen:
+            continue
+        seen.add(r["name"])
+        uniq.append(r)
+    repos = uniq
 
     rows = []
-    code_re = re.compile(r"^([GHIJK])(\d+)\b")
     for r in repos:
-        desc = r.get("description") or ""
-        m = code_re.match(desc)
+        desc = " ".join((r.get("description") or "").split())
+        m = CODE_RE.match(desc)
         code = m.group(0) if m else ""
         series = code[:1] if code else "生态"
-        title = desc.split(" | ", 1)[1] if " | " in desc else desc
-        title = re.sub(r"\s*\|\s*千界花园\s*\S*\s*$", "", title)
+        title = clean_desc(desc)
         # CI 最近结论（公开仓库的 check-runs）
         sha_r = _get("%s/repos/%s/%s/git/ref/heads/%s" % (API, a.owner, r["name"],
                                                           r["default_branch"]), a.token)
@@ -103,9 +121,8 @@ def main():
             if t is None:
                 continue
             try:
-                import base64
                 txt = base64.b64decode(t.get("content", "") or "").decode("utf-8", "replace")
-                for line in txt.split("\\n"):
+                for line in txt.splitlines():
                     if line.startswith("**判定"):
                         patent = line.replace("**", "").replace("判定：", "")[:40]
                         break
@@ -114,14 +131,13 @@ def main():
             if patent != "-":
                 break
         rows.append({"repo": "%s/%s" % (a.owner, r["name"]), "code": code or "生态",
-                     "series": series, "description": desc, "ci": ci,
+                     "series": series, "description": desc, "title": title, "ci": ci,
                      "pushed_at": (r.get("pushed_at") or "")[:10], "patent": patent})
 
-    order = ["G", "H", "I", "J", "K", "生态"]
     lines = ["# 千界花园 · 全花园目录（自动生成）", "",
              "由 `tools/build_index.py` 自动构建（周定时重建）。"
              "任何人可按此目录找到对应研究线/模板/工具。", ""]
-    for s in order:
+    for s in ORDER:
         grp = [r for r in rows if r["series"] == s]
         if not grp:
             continue
@@ -131,27 +147,28 @@ def main():
         lines.append("|---|---|---|---|---|---|")
         for r in grp:
             name = r["repo"].split("/")[1]
-            title = r["description"].split(" | ", 1)[1] if " | " in r["description"] else ""
             link = "[%s](https://github.com/%s)" % (name, r["repo"])
             lines.append("| %s | %s | %s | %s | %s | %s |" % (
-                link, r["code"], title[:44], r["ci"], r["pushed_at"], r["patent"]))
+                link, cell(r["code"]), cell(r["title"][:44]), r["ci"], r["pushed_at"],
+                cell(r["patent"])))
         lines.append("")
     lines += ["## 生态与工具仓（非研究线）", ""]
     eco = [r for r in rows if r["series"] == "生态"]
     for r in eco:
         lines.append("- [%s](https://github.com/%s) — %s（CI=%s）" % (
-            r["repo"].split("/")[1], r["repo"], r["description"][:60], r["ci"]))
+            r["repo"].split("/")[1], r["repo"], r["title"][:60], r["ci"]))
     lines += ["", "---", "",
               "English: this catalog is auto-generated weekly. All repositories are public; "
               "the patent drafts under `patents/` are **open templates** anyone may use for "
               "their own patent applications — this account files no patents and claims no rights.",
               "", "重建：`python tools/build_index.py --owner %s --out .`" % a.owner, ""]
     open(os.path.join(a.out, "INDEX.md"), "w", encoding="utf-8", newline="\n").write(
-        "\n".join(lines).replace("\\n", "\n"))
+        "\n".join(lines))
     jp = os.path.join(a.out, "index.json")
     json.dump(rows, open(jp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(json.dumps({"repos": len(rows), "by_series": {s: sum(1 for r in rows if r["series"] == s)
-                                                        for s in order}}, ensure_ascii=False))
+    print(json.dumps({"repos": len(rows),
+                      "by_series": {s: sum(1 for r in rows if r["series"] == s) for s in ORDER}},
+                     ensure_ascii=False))
 
 
 if __name__ == "__main__":

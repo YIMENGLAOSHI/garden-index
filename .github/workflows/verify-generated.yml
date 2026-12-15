@@ -1,0 +1,23 @@
+name: verify-generated
+# 生成产物一致性：重跑生成器后 git diff 必须为空。
+# 目录表取自 GitHub 实时状态（最近推送/CI 结论），任何被收录仓有新推送都会让
+# 已提交产物过期，所以只在定时与手动触发时跑；push/PR 由 ci.yml 做语法与产物完整性检查。
+on:
+  schedule:
+    - cron: "30 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: rebuild index, git diff must be empty
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python tools/build_index.py --owner yimeng2026 --out .
+          git diff --exit-code

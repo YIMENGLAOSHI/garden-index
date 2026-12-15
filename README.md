@@ -6,7 +6,7 @@
 > 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
 
 [L index / INDEX.md](INDEX.md) 由 `tools/build_index.py` 每周自动重建：
-抓取全部 garden 仓 → 按系列（G/H/I/J/K/生态）分组 → 编号/定位/CI/最近推送/专利判定。
+抓取全部 garden 仓 → 按系列（G/H/I/J/K/M/N/P/生态）分组 → 编号/定位/CI/最近推送/专利判定。
 
 ## 为什么存在
 
@@ -35,8 +35,8 @@ print("index artifacts OK")
 PY
 ```
 
-**未在本机验证**：
-- `tools/build_index.py` 未在本机完整跑通：匿名请求 GitHub API 返回 HTTP 403，带 token 运行时 150 秒内未抓完（仓数较多）。CI 的 `rebuild.yml` 每周自动重建。
+**已在本机验证**（2026-12-15）：
+- `tools/build_index.py` 带 `GITHUB_TOKEN` 完整跑通：66 仓，约 3.5 分钟；匿名请求受 60 次/小时速率限制会失败。CI 的 `rebuild.yml` 每周自动重建，`verify-generated.yml` 定时重跑并要求 `git diff` 为空。
 
 ---
 
