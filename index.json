@@ -325,7 +325,7 @@
   "series": "生态",
   "description": "千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog",
   "title": "千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-15",
   "patent": "-"
  },
@@ -605,7 +605,7 @@
   "series": "横向基础设施",
   "description": "Academic and IP dossier kit: literature, prior art, claims, evidence plans and patent landscape before code",
   "title": "Academic and IP dossier kit: literature, prior art, claims, evidence plans and patent landscape before code",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-15",
   "patent": "-"
  },
