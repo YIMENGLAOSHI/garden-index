@@ -17,7 +17,7 @@
 | 目录 | 用途 |
 |---|---|
 | `INDEX.md` / `index.json` | 生成产物：全花园目录表与机器可读索引（**不要手改**，由脚本重建） |
-| `tools/` | `build_index.py`：抓取 owner 名下全部 garden 仓并重建上表 |
+| `tools/` | `build_index.py`：抓取 garden* 仓、qianjie-garden 主题仓与显式纳管仓并重建上表 |
 | `docs/` | `dependency-graph.md` 等说明 |
 
 ## 复现命令
@@ -25,6 +25,9 @@
 ```bash
 # 重建目录（会覆写 INDEX.md 与 index.json；公开数据即可运行，配 GITHUB_TOKEN 提高配额）
 python3 tools/build_index.py --owner yimeng2026 --out .
+
+# 离线快照校验（不联网，CI 在 push/PR 上跑）：用已提交 index.json 重渲染，要求与 INDEX.md 一致
+python3 tools/build_index.py --offline
 
 # 产物完整性自检（CI 步骤）
 python3 - <<'PY'
@@ -36,7 +39,7 @@ PY
 ```
 
 **已在本机验证**（2026-12-15）：
-- `tools/build_index.py` 带 `GITHUB_TOKEN` 完整跑通：66 仓，约 3.5 分钟；匿名请求受 60 次/小时速率限制会失败。CI 的 `rebuild.yml` 每周自动重建，`verify-generated.yml` 定时重跑并要求 `git diff` 为空。
+- `tools/build_index.py` 带 `GITHUB_TOKEN` 完整跑通：71 仓，约 4 分钟；匿名请求受 60 次/小时速率限制会失败。CI 的 `rebuild.yml` 每周自动重建；`verify-generated.yml` 定时联网重跑并要求 `git diff` 为空，`ci.yml` 的 `--offline` 在 push/PR 上校验快照与表体一致。
 
 ---
 

@@ -60,6 +60,36 @@
   "patent": "-"
  },
  {
+  "repo": "yimeng2026/conformance-kit",
+  "code": "横向基础设施",
+  "series": "横向基础设施",
+  "description": "Standards as code: cross-domain conformance kits and evidence receipts",
+  "title": "Standards as code: cross-domain conformance kits and evidence receipts",
+  "ci": "unknown",
+  "pushed_at": "2026-12-15",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/delivery-os",
+  "code": "横向基础设施",
+  "series": "横向基础设施",
+  "description": "Delivery OS: pilot charters, acceptance receipts and handover templates",
+  "title": "Delivery OS: pilot charters, acceptance receipts and handover templates",
+  "ci": "success",
+  "pushed_at": "2026-12-15",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/drug-line",
+  "code": "药品线",
+  "series": "药品线",
+  "description": "Drug line: reproducible evaluation and polypharmacy evidence layer",
+  "title": "Drug line: reproducible evaluation and polypharmacy evidence layer",
+  "ci": "success",
+  "pushed_at": "2026-12-15",
+  "patent": "-"
+ },
+ {
   "repo": "yimeng2026/flora-vcell-audit",
   "code": "生态",
   "series": "生态",
@@ -77,6 +107,16 @@
   "title": "前沿共生计划：全球 AI for Science 项目目录、证据分级、互补协作与可复现验证。",
   "ci": "unknown",
   "pushed_at": "2026-12-14",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/fyp109-map",
+  "code": "横向基础设施",
+  "series": "横向基础设施",
+  "description": "15th Five-Year Plan 109 projects: source-verified mission map and capability gaps",
+  "title": "15th Five-Year Plan 109 projects: source-verified mission map and capability gaps",
+  "ci": "success",
+  "pushed_at": "2026-12-15",
   "patent": "-"
  },
  {
@@ -285,7 +325,7 @@
   "series": "生态",
   "description": "千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog",
   "title": "千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-15",
   "patent": "-"
  },
@@ -556,6 +596,16 @@
   "description": "窄可证伪 pilot：把 TOE-SYLVA framework/09 的 M_W“涌现推导”判成拟合（Lean 无公理定理 + 可复算负对照）。MIT。",
   "title": "窄可证伪 pilot：把 TOE-SYLVA framework/09 的 M_W“涌现推导”判成拟合（Lean 无公理定理 + 可复算负对照）。MIT。",
   "ci": "success",
+  "pushed_at": "2026-12-15",
+  "patent": "-"
+ },
+ {
+  "repo": "yimeng2026/scholar-ip-kit",
+  "code": "横向基础设施",
+  "series": "横向基础设施",
+  "description": "Academic and IP dossier kit: literature, prior art, claims, evidence plans and patent landscape before code",
+  "title": "Academic and IP dossier kit: literature, prior art, claims, evidence plans and patent landscape before code",
+  "ci": "unknown",
   "pushed_at": "2026-12-15",
   "patent": "-"
  },

@@ -1,4 +1,9 @@
 name: ci
+# 两种一致性校验的分工（都在 push/PR 上可跑的是离线快照校验）：
+# - 离线快照校验（本文件）：不联网，用已提交的 index.json 重渲染，要求与 INDEX.md
+#   逐字节一致。只保证「表体 = 快照 + 当前渲染逻辑」（防手改、防渲染漂移），不校验实时新鲜度。
+# - 联网重建校验（verify-generated.yml）：实取 GitHub 后重跑，要求 git diff 为空。
+#   表体含实时「最近推送 / CI 结论」，任何被收录仓一有推送就会过期，所以只在定时与手动触发。
 on: [push, pull_request]
 jobs:
   check:
@@ -18,3 +23,5 @@ jobs:
           assert text.strip(), "INDEX.md is empty"
           print("index artifacts OK")
           PY
+      - name: snapshot consistency (offline)
+        run: python tools/build_index.py --offline

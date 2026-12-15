@@ -74,6 +74,21 @@
 |---|---|---|---|---|---|
 | [garden-device-briefs](https://github.com/yimeng2026/garden-device-briefs) | P1-P6 | 自供能器件专利交底书（公开模板，账号不持权） | success | 2026-12-15 | 不立 |
 
+## 药品线（1）
+
+| 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
+|---|---|---|---|---|---|
+| [drug-line](https://github.com/yimeng2026/drug-line) | 药品线 | Drug line: reproducible evaluation and polyp | success | 2026-12-15 | - |
+
+## 横向基础设施（4）
+
+| 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
+|---|---|---|---|---|---|
+| [conformance-kit](https://github.com/yimeng2026/conformance-kit) | 横向基础设施 | Standards as code: cross-domain conformance  | unknown | 2026-12-15 | - |
+| [delivery-os](https://github.com/yimeng2026/delivery-os) | 横向基础设施 | Delivery OS: pilot charters, acceptance rece | success | 2026-12-15 | - |
+| [fyp109-map](https://github.com/yimeng2026/fyp109-map) | 横向基础设施 | 15th Five-Year Plan 109 projects: source-ver | success | 2026-12-15 | - |
+| [scholar-ip-kit](https://github.com/yimeng2026/scholar-ip-kit) | 横向基础设施 | Academic and IP dossier kit: literature, pri | unknown | 2026-12-15 | - |
+
 ## 生态（34）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
@@ -91,7 +106,7 @@
 | [garden-demo](https://github.com/yimeng2026/garden-demo) | 生态 | 端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计 | success | 2026-12-15 | - |
 | [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) | 生态 | Auditable offline-first reliability, world-s | unknown | 2026-12-14 | - |
 | [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) | 生态 | 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 | unknown | 2026-12-14 | - |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 \| auto-gener | unknown | 2026-12-15 | - |
+| [garden-index](https://github.com/yimeng2026/garden-index) | 生态 | 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 \| auto-gener | success | 2026-12-15 | - |
 | [garden-openbim-adapter](https://github.com/yimeng2026/garden-openbim-adapter) | 生态 | BIM-IR \| 一语义核+分层后端（Revit API/IFC/Speckle）+ 往 | success | 2026-12-15 | - |
 | [garden-registry](https://github.com/yimeng2026/garden-registry) | 生态 | 花园自身运营登记：34 仓状态机、依赖需求、可开工判定 | success | 2026-12-15 | - |
 | [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) | 生态 | 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 | success | 2026-12-14 | - |
@@ -128,7 +143,7 @@
 - [garden-demo](https://github.com/yimeng2026/garden-demo) — 端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计（CI=success）
 - [garden-ecosystem](https://github.com/yimeng2026/garden-ecosystem) — Auditable offline-first reliability, world-state, evaluation（CI=unknown）
 - [garden-evidence-chain](https://github.com/yimeng2026/garden-evidence-chain) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=unknown）
-- [garden-index](https://github.com/yimeng2026/garden-index) — 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog（CI=unknown）
+- [garden-index](https://github.com/yimeng2026/garden-index) — 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog（CI=success）
 - [garden-openbim-adapter](https://github.com/yimeng2026/garden-openbim-adapter) — BIM-IR | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议（CI=success）
 - [garden-registry](https://github.com/yimeng2026/garden-registry) — 花园自身运营登记：34 仓状态机、依赖需求、可开工判定（CI=success）
 - [garden-self-audit](https://github.com/yimeng2026/garden-self-audit) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=success）
