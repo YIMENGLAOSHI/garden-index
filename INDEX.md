@@ -21,7 +21,7 @@
 | [garden-benchmark](https://github.com/yimeng2026/garden-benchmark) | H2 | 忆阻器仿真-实测对齐公开基准集 | success | 2026-12-15 | - |
 | [garden-entropy-protocol](https://github.com/yimeng2026/garden-entropy-protocol) | H1 | 忆阻器熵源/PUF 评估协议与判据（外协执行） | success | 2026-12-15 | - |
 | [garden-gatekeeper](https://github.com/yimeng2026/garden-gatekeeper) | H10 | 代理模型五维验收自动化器 | success | 2026-12-15 | - |
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | H9 | 负结果与零模型公开登记库 | failure | 2026-12-15 | - |
+| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | H9 | 负结果与零模型公开登记库 | success | 2026-12-15 | - |
 
 ## I 系 · 领域推广线（4）
 
@@ -58,7 +58,7 @@
 |---|---|---|---|---|---|
 | [FLORA](https://github.com/yimeng2026/FLORA) | 生态 |  | unknown | 2026-12-14 | - |
 | [PFE](https://github.com/yimeng2026/PFE) | 生态 |  | unknown | 2026-12-14 | - |
-| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 生态 |  | failure | 2026-12-15 | - |
+| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | 生态 |  | unknown | 2026-12-15 | - |
 | [ai-capsule](https://github.com/yimeng2026/ai-capsule) | 生态 |  | success | 2026-12-15 | - |
 | [bloom-scores](https://github.com/yimeng2026/bloom-scores) | 生态 | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）| 千界花园 | success | 2026-12-15 | - |
 | [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) | 生态 |  | success | 2026-12-15 | - |
@@ -91,7 +91,7 @@
 | [sylva-ctia](https://github.com/yimeng2026/sylva-ctia) | 生态 |  | success | 2026-12-15 | - |
 | [sylva-papers](https://github.com/yimeng2026/sylva-papers) | 生态 |  | unknown | 2026-12-14 | - |
 | [sylva-proven-corpus](https://github.com/yimeng2026/sylva-proven-corpus) | 生态 |  | unknown | 2026-12-14 | - |
-| [sylva-sfra](https://github.com/yimeng2026/sylva-sfra) | 生态 |  | unknown | 2026-12-15 | - |
+| [sylva-sfra](https://github.com/yimeng2026/sylva-sfra) | 生态 |  | success | 2026-12-15 | - |
 | [sylva-sva](https://github.com/yimeng2026/sylva-sva) | 生态 |  | success | 2026-12-15 | - |
 | [sylva-vea](https://github.com/yimeng2026/sylva-vea) | 生态 |  | success | 2026-12-15 | - |
 | [toe-verification](https://github.com/yimeng2026/toe-verification) | 生态 |  | unknown | 2026-12-14 | - |
@@ -102,7 +102,7 @@
 
 - [FLORA](https://github.com/yimeng2026/FLORA) — FLORA · Language-Prior Guided Biomolecular Sampling (LPG-BS)（CI=unknown）
 - [PFE](https://github.com/yimeng2026/PFE) — PFE（Precision Fitting Engineering，精密拟合工程）是 TOE-SYLVA 中为代理模型（（CI=unknown）
-- [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) — 可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。（CI=failure）
+- [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) — 可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。（CI=unknown）
 - [ai-capsule](https://github.com/yimeng2026/ai-capsule) — AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件（CI=success）
 - [bloom-scores](https://github.com/yimeng2026/bloom-scores) — Bloom Scores | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）| 千界花园（CI=success）
 - [bloombloomgarden](https://github.com/yimeng2026/bloombloomgarden) — 千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提供 Next.js 研究 API（CI=success）
@@ -135,7 +135,7 @@
 - [sylva-ctia](https://github.com/yimeng2026/sylva-ctia) — CTIA - Clinical Trial Integrity Audit: falsifiable, confound（CI=success）
 - [sylva-papers](https://github.com/yimeng2026/sylva-papers) — TOE-SYLVA 拆分：论文/投稿/审计 corpus + papers<->Lean 血缘登记。（CI=unknown）
 - [sylva-proven-corpus](https://github.com/yimeng2026/sylva-proven-corpus) — TOE-SYLVA 拆分：28.8 万 SYLVA_Proven* 批量平凡定理语料 + 生成器源码，作反向蒸馏/压力测（CI=unknown）
-- [sylva-sfra](https://github.com/yimeng2026/sylva-sfra) — SFRA - Statistical Forensics Reliability Audit: falsifiable （CI=unknown）
+- [sylva-sfra](https://github.com/yimeng2026/sylva-sfra) — SFRA - Statistical Forensics Reliability Audit: falsifiable （CI=success）
 - [sylva-sva](https://github.com/yimeng2026/sylva-sva) — SVA - Splicing Variant Audit: falsifiable third-party audit （CI=success）
 - [sylva-vea](https://github.com/yimeng2026/sylva-vea) — VEA - Variant Effect Audit: falsifiable third-party audit of（CI=success）
 - [toe-verification](https://github.com/yimeng2026/toe-verification) — TOE-SYLVA 拆分：真实证明率仪表盘 / 血缘校验 / 诚实审计 / 数值验证工具集（零依赖）。（CI=unknown）

@@ -22,7 +22,7 @@
   "code": "生态",
   "series": "生态",
   "description": "可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。",
-  "ci": "failure",
+  "ci": "unknown",
   "pushed_at": "2026-12-15",
   "patent": "-"
  },
@@ -310,7 +310,7 @@
   "code": "H9",
   "series": "H",
   "description": "H9 | 负结果与零模型公开登记库",
-  "ci": "failure",
+  "ci": "success",
   "pushed_at": "2026-12-15",
   "patent": "-"
  },
@@ -544,7 +544,7 @@
   "code": "生态",
   "series": "生态",
   "description": "SFRA - Statistical Forensics Reliability Audit: falsifiable evaluation of GRIM/statcheck-style deterministic data-integrity forensics on retracted vs clean RCTs",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-15",
   "patent": "-"
  },
