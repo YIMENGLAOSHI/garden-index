@@ -12,13 +12,31 @@
 
 千界花园的模板与工具是无私公开的；**能被发现才有用**。本仓是唯一的入口目录。
 
-## 重建
+## 目录说明
+
+| 目录 | 用途 |
+|---|---|
+| `INDEX.md` / `index.json` | 生成产物：全花园目录表与机器可读索引（**不要手改**，由脚本重建） |
+| `tools/` | `build_index.py`：抓取 owner 名下全部 garden 仓并重建上表 |
+| `docs/` | `dependency-graph.md` 等说明 |
+
+## 复现命令
 
 ```bash
-python tools/build_index.py --owner yimeng2026 --out .
+# 重建目录（会覆写 INDEX.md 与 index.json；公开数据即可运行，配 GITHUB_TOKEN 提高配额）
+python3 tools/build_index.py --owner yimeng2026 --out .
+
+# 产物完整性自检（CI 步骤）
+python3 - <<'PY'
+import json
+json.load(open("index.json", encoding="utf-8"))
+assert open("INDEX.md", encoding="utf-8").read().strip()
+print("index artifacts OK")
+PY
 ```
 
-CI 每周自动重建并提交（公开数据，无需密钥）。
+**未在本机验证**：
+- `tools/build_index.py` 未在本机完整跑通：匿名请求 GitHub API 返回 HTTP 403，带 token 运行时 150 秒内未抓完（仓数较多）。CI 的 `rebuild.yml` 每周自动重建。
 
 ---
 
