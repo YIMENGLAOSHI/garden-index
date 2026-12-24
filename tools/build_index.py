@@ -9,7 +9,16 @@
 - 离线校验（--offline）：不联网，用已提交的 index.json 快照重渲染，要求与已提交
   INDEX.md 逐字节一致；只校验「表体与快照/渲染逻辑一致」，不校验实时新鲜度。
 
-用法：python tools/build_index.py [--owner yimeng2026] [--out .] [--offline]
+用法：python tools/build_index.py [--owner <当前登录名>] [--out .] [--offline]
+    CI 里不要写死登录名：GitHub 会自动提供 $GITHUB_REPOSITORY_OWNER，生成器自己推断。
+
+2026-12-25 修复（本仓曾被清空过一次，记录在此防止复发）：
+  - 账号由 `yimeng2026` 改名为 `YIMENGLAOSHI` 后，`/users/yimeng2026/repos` 返回 404
+    （GitHub 对用户改名**不做 API 重定向**，网页侧才会 301）。
+  - 旧版 `--owner` 默认写死 `yimeng2026`，`fetch_rows` 把空结果原样返回，于是
+    **联网重建会把 INDEX.md 写成只剩 5 个显式纳管仓的空目录并提交**——目录表从 129 仓
+    跌到 5 仓，且因为 rebuild.yml 每周定时跑，这是一次会自我重复的数据损坏。
+  - 修法：`--owner` 缺省改为自动推断；取不到仓库时**报错退出**，绝不写出空目录。
 """
 import argparse
 import base64
@@ -83,6 +92,17 @@ def fetch_rows(owner, token):
             break
         page += 1
     repos_all = list(repos)
+    # 空结果守卫：登录名失效时这里会拿到 []，旧版一路带到渲染，把目录写成空表并提交。
+    # 宁可失败，也不要静默产出空目录（空目录看起来"成功"，破坏力更大）。
+    if not repos_all:
+        user = _get("%s/users/%s" % (API, owner), token)
+        if user is None:
+            raise SystemExit(
+                "取不到 %s 的任何仓库：该登录名在 API 侧不存在——账号很可能已改名。"
+                "GitHub 对用户改名不做 API 重定向（网页侧才会 301）。"
+                "请用 `gh api /user --jq .login` 或访问 https://github.com/settings/admin "
+                "确认当前登录名，再带 --owner <当前登录名> 重跑。" % owner)
+        raise SystemExit("取不到 %s 的任何公开仓库（可能全为私有，或 token 无权查看）" % owner)
     repos = [r for r in repos if r["name"].startswith("garden")]
     # 家族发现：除 garden* 前缀外，纳入带 qianjie-garden 主题的协作仓
     # （TOE-SYLVA 拆分、flora-vcell-audit、urban-rural-cluster-sim、ai-capsule、node-*、PFE 等），
@@ -209,17 +229,42 @@ def offline_check(out, owner):
     print(json.dumps({"offline": True, "repos": len(rows)}, ensure_ascii=False))
 
 
+def detect_owner(out):
+    """推断当前登录名：优先 CI 环境变量，其次从本仓 git remote 解析。
+
+    登录名绝不写死成默认值——账号改名后，写死的默认值会让联网重建产出空目录、
+    让 --offline 用旧名渲染链接，两种模式还会彼此不一致。
+    """
+    env = os.environ.get("GITHUB_REPOSITORY_OWNER")
+    if env:
+        return env
+    import subprocess
+    try:
+        url = subprocess.run(["git", "-C", out, "config", "--get", "remote.origin.url"],
+                             capture_output=True, text=True, timeout=20).stdout.strip()
+    except Exception:
+        url = ""
+    m = re.search(r"github\.com[:/]([^/]+)/", url)
+    return m.group(1) if m else None
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--owner", default="yimeng2026")
+    ap.add_argument("--owner", default=None,
+                    help="GitHub 登录名；缺省时取 $GITHUB_REPOSITORY_OWNER 或 git remote 推断")
     ap.add_argument("--out", default=".")
-    ap.add_argument("--token", default=os.environ.get("GITHUB_TOKEN", ""))
+    ap.add_argument("--token", default=os.environ.get("GITHUB_TOKEN")
+                    or os.environ.get("GH_TOKEN") or "")
     ap.add_argument("--offline", action="store_true",
                     help="不联网：用已提交 index.json 快照重渲染并要求与 INDEX.md 一致")
     a = ap.parse_args()
+    owner = a.owner or detect_owner(a.out)
+    if not owner:
+        raise SystemExit("无法确定 GitHub 登录名：请传 --owner <当前登录名>，"
+                         "或设置 GITHUB_REPOSITORY_OWNER / 保证仓库有 github.com 的 origin")
 
     if a.offline:
-        offline_check(a.out, a.owner)
+        offline_check(a.out, owner)
         return
 
     rows = fetch_rows(a.owner, a.token)

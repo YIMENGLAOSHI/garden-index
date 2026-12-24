@@ -22,5 +22,5 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python tools/build_index.py --owner yimeng2026 --out .
+          python tools/build_index.py --owner "${GITHUB_REPOSITORY_OWNER}" --out .
           git diff --exit-code

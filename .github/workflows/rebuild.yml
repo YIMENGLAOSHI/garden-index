@@ -15,7 +15,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - name: build index
-        run: python tools/build_index.py --owner yimeng2026 --token "${{ secrets.GITHUB_TOKEN }}" --out .
+        # 不写死登录名：$GITHUB_REPOSITORY_OWNER 由 GitHub 注入，改名后自动跟随。
+        # 写死旧名 yimeng2026 曾在 2026-12 把目录表清空到只剩 5 仓。
+        run: python tools/build_index.py --owner "${{ github.repository_owner }}" --token "${{ secrets.GITHUB_TOKEN }}" --out .
       - name: commit if changed
         run: |
           git config user.name "garden-index-bot"
