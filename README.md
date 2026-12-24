@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 35 次提交 · **门户与治理**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-index/commits/main) · **门户与治理**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 [L index / INDEX.md](INDEX.md) 由 `tools/build_index.py` 每周自动重建：
 抓取全部 garden 仓 → 按系列（G/H/I/J/K/M/N/P/生态）分组 → 编号/定位/CI/最近推送/专利判定。
@@ -24,7 +24,7 @@
 
 ```bash
 # 重建目录（会覆写 INDEX.md 与 index.json；公开数据即可运行，配 GITHUB_TOKEN 提高配额）
-python3 tools/build_index.py --owner yimeng2026 --out .
+python3 tools/build_index.py --owner YIMENGLAOSHI --out .
 
 # 离线快照校验（不联网，CI 在 push/PR 上跑）：用已提交 index.json 重渲染，要求与 INDEX.md 一致
 python3 tools/build_index.py --offline
@@ -56,4 +56,4 @@ PY
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
-**花园运营层**：[状态登记](https://github.com/yimeng2026/garden-registry) · [证据链（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [自我审计（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [总索引](https://github.com/yimeng2026/garden-index)
+**花园运营层**：[状态登记](https://github.com/YIMENGLAOSHI/garden-registry) · [证据链（已归档→registry）](https://github.com/YIMENGLAOSHI/garden-registry) · [自我审计（已归档→registry）](https://github.com/YIMENGLAOSHI/garden-registry) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
