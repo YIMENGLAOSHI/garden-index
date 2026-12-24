@@ -445,7 +445,7 @@
   "series": "K",
   "description": "K1 | 优化/RL 主张的预算对齐对照协议 | 千界花园 K 系",
   "title": "优化/RL 主张的预算对齐对照协议",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "不立"
  },
@@ -465,7 +465,7 @@
   "series": "I",
   "description": "I3 | 量子安全边缘部署决策模型 | 千界花园 I 系",
   "title": "量子安全边缘部署决策模型",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "不立"
  },
@@ -475,7 +475,7 @@
   "series": "生态",
   "description": "花园自身运营登记：34 仓状态机、依赖需求、可开工判定",
   "title": "花园自身运营登记：34 仓状态机、依赖需求、可开工判定",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },
@@ -495,7 +495,7 @@
   "series": "K",
   "description": "K3 | 仿真器保真度与 sim-to-real 差距量化协议 | 千界花园 K 系",
   "title": "仿真器保真度与 sim-to-real 差距量化协议",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "可立模板"
  },
@@ -505,7 +505,7 @@
   "series": "生态",
   "description": "工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论",
   "title": "工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },
@@ -515,7 +515,7 @@
   "series": "I",
   "description": "I6 | 符号回归（SINDy）的代理数据零模型对照协议 | 千界花园 I 系",
   "title": "符号回归（SINDy）的代理数据零模型对照协议",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "可立方法模板"
  },
@@ -525,7 +525,7 @@
   "series": "G",
   "description": "G0 阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部花园研究线的公共契约层",
   "title": "阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部花园研究线的公共契约层",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },
@@ -535,7 +535,7 @@
   "series": "G",
   "description": "G5 前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园研究线",
   "title": "前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园研究线",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },

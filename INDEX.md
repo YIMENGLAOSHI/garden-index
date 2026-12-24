@@ -9,8 +9,8 @@
 | [garden-enclosure](https://github.com/YIMENGLAOSHI/garden-enclosure) | G1 | 复合封装便携存储样机：合成热源法迭代热结构 + 分级跌落 + 数据哈希校验；含 HAMR | success | 2026-12-24 | - |
 | [garden-memristor](https://github.com/YIMENGLAOSHI/garden-memristor) | G3 | 氧化物忆阻器模拟突触：形成窗口→统计状态数→保持与读干扰→STDP 判据与零对照→阵列串 | success | 2026-12-24 | - |
 | [garden-nv-char](https://github.com/YIMENGLAOSHI/garden-nv-char) | G4 | NV 量子辅助表征：校准线→正向模型→伪影分离→不可测清单；为 G2/G3 提供测量服务 | success | 2026-12-24 | - |
-| [garden-stage-gate](https://github.com/YIMENGLAOSHI/garden-stage-gate) | G0 | 阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部 | success | 2026-12-24 | - |
-| [garden-survey](https://github.com/YIMENGLAOSHI/garden-survey) | G5 | 前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园 | success | 2026-12-24 | - |
+| [garden-stage-gate](https://github.com/YIMENGLAOSHI/garden-stage-gate) | G0 | 阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部 | unknown | 2026-12-24 | - |
+| [garden-survey](https://github.com/YIMENGLAOSHI/garden-survey) | G5 | 前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园 | unknown | 2026-12-24 | - |
 | [garden-vo2](https://github.com/YIMENGLAOSHI/garden-vo2) | G2 | VO₂ 动态开关：电触发 vs 热触发三项判别；薄膜基线→器件→循环失效，逐段阶段门 | success | 2026-12-24 | - |
 
 ## H 系 · 协议/软件/模型线（5）
@@ -29,8 +29,8 @@
 |---|---|---|---|---|---|
 | [garden-claimcheck](https://github.com/YIMENGLAOSHI/garden-claimcheck) | I2 | 引文-主张完整性核对器 | success | 2026-12-24 | 不立 |
 | [garden-matfalsify](https://github.com/YIMENGLAOSHI/garden-matfalsify) | I1 | 材料假设证伪流水线（FLORA 模式的材料推广） | success | 2026-12-24 | 可立模板 |
-| [garden-qsafe-edge](https://github.com/YIMENGLAOSHI/garden-qsafe-edge) | I3 | 量子安全边缘部署决策模型 | success | 2026-12-24 | 不立 |
-| [garden-sindy-null](https://github.com/YIMENGLAOSHI/garden-sindy-null) | I6 | 符号回归（SINDy）的代理数据零模型对照协议 | success | 2026-12-24 | 可立方法模板 |
+| [garden-qsafe-edge](https://github.com/YIMENGLAOSHI/garden-qsafe-edge) | I3 | 量子安全边缘部署决策模型 | unknown | 2026-12-24 | 不立 |
+| [garden-sindy-null](https://github.com/YIMENGLAOSHI/garden-sindy-null) | I6 | 符号回归（SINDy）的代理数据零模型对照协议 | unknown | 2026-12-24 | 可立方法模板 |
 
 ## J 系 · 证据纪律横向铺开（6）
 
@@ -49,8 +49,8 @@
 |---|---|---|---|---|---|
 | [garden-contamination](https://github.com/YIMENGLAOSHI/garden-contamination) | K2 | LLM 评测污染检查器 | success | 2026-12-24 | 可立模板 |
 | [garden-meta-audit](https://github.com/YIMENGLAOSHI/garden-meta-audit) | K4 | 元审计调度器（审计其自我审计） | success | 2026-12-24 | 不立 |
-| [garden-opt-baseline](https://github.com/YIMENGLAOSHI/garden-opt-baseline) | K1 | 优化/RL 主张的预算对齐对照协议 | success | 2026-12-24 | 不立 |
-| [garden-sim2real](https://github.com/YIMENGLAOSHI/garden-sim2real) | K3 | 仿真器保真度与 sim-to-real 差距量化协议 | success | 2026-12-24 | 可立模板 |
+| [garden-opt-baseline](https://github.com/YIMENGLAOSHI/garden-opt-baseline) | K1 | 优化/RL 主张的预算对齐对照协议 | unknown | 2026-12-24 | 不立 |
+| [garden-sim2real](https://github.com/YIMENGLAOSHI/garden-sim2real) | K3 | 仿真器保真度与 sim-to-real 差距量化协议 | unknown | 2026-12-24 | 可立模板 |
 
 ## M 系 · 方法/公共底座线（3）
 
@@ -110,9 +110,9 @@
 | [garden-freecad-adapter](https://github.com/YIMENGLAOSHI/garden-freecad-adapter) | 生态 | Absorbed FreeCAD-MCP surface (MIT upstream,  | success | 2026-12-24 | - |
 | [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 生态 | 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 \| auto-gener | unknown | 2026-12-24 | - |
 | [garden-openbim-adapter](https://github.com/YIMENGLAOSHI/garden-openbim-adapter) | 生态 | BIM-IR \| 一语义核+分层后端（Revit API/IFC/Speckle）+ 往 | success | 2026-12-24 | - |
-| [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry) | 生态 | 花园自身运营登记：34 仓状态机、依赖需求、可开工判定 | success | 2026-12-24 | - |
+| [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry) | 生态 | 花园自身运营登记：34 仓状态机、依赖需求、可开工判定 | unknown | 2026-12-24 | - |
 | [garden-self-audit](https://github.com/YIMENGLAOSHI/garden-self-audit) | 生态 | 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 | success | 2026-12-19 | - |
-| [garden-simulator](https://github.com/YIMENGLAOSHI/garden-simulator) | 生态 | 工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现 | success | 2026-12-24 | - |
+| [garden-simulator](https://github.com/YIMENGLAOSHI/garden-simulator) | 生态 | 工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现 | unknown | 2026-12-24 | - |
 | [garden-templates](https://github.com/YIMENGLAOSHI/garden-templates) | 生态 | 领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板 | success | 2026-12-24 | - |
 | [garden-widgets](https://github.com/YIMENGLAOSHI/garden-widgets) | 生态 | Auditable research widgets, static evidence  | unknown | 2026-12-14 | - |
 | [node-chwirut-holdout](https://github.com/YIMENGLAOSHI/node-chwirut-holdout) | 生态 | 生态L2真数据金标准节点：NIST Chwirut2 留出协议的独立stdlib复现（双 | unknown | 2026-12-19 | - |
@@ -149,9 +149,9 @@
 - [garden-freecad-adapter](https://github.com/YIMENGLAOSHI/garden-freecad-adapter) — Absorbed FreeCAD-MCP surface (MIT upstream, vendored addon) （CI=success）
 - [garden-index](https://github.com/YIMENGLAOSHI/garden-index) — 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog（CI=unknown）
 - [garden-openbim-adapter](https://github.com/YIMENGLAOSHI/garden-openbim-adapter) — BIM-IR | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议（CI=success）
-- [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry) — 花园自身运营登记：34 仓状态机、依赖需求、可开工判定（CI=success）
+- [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry) — 花园自身运营登记：34 仓状态机、依赖需求、可开工判定（CI=unknown）
 - [garden-self-audit](https://github.com/YIMENGLAOSHI/garden-self-audit) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=success）
-- [garden-simulator](https://github.com/YIMENGLAOSHI/garden-simulator) — 工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论（CI=success）
+- [garden-simulator](https://github.com/YIMENGLAOSHI/garden-simulator) — 工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论（CI=unknown）
 - [garden-templates](https://github.com/YIMENGLAOSHI/garden-templates) — 领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板（CI=success）
 - [garden-widgets](https://github.com/YIMENGLAOSHI/garden-widgets) — Auditable research widgets, static evidence snapshots, and t（CI=unknown）
 - [node-chwirut-holdout](https://github.com/YIMENGLAOSHI/node-chwirut-holdout) — 生态L2真数据金标准节点：NIST Chwirut2 留出协议的独立stdlib复现（双通道+负对照+拟前冻结）（CI=unknown）
