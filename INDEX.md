@@ -6,16 +6,16 @@
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [drug-line](https://github.com/yimeng2026/drug-line) | 药品线 | Drug line: reproducible evaluation and polyp | unknown | 2026-12-19 | - |
+| [drug-line](https://github.com/yimeng2026/drug-line) | 药品线 | Drug line: reproducible evaluation and polyp | failure | 2026-12-24 | - |
 
 ## 横向基础设施（4）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [conformance-kit](https://github.com/yimeng2026/conformance-kit) | 横向基础设施 | Standards as code: cross-domain conformance  | success | 2026-12-15 | - |
-| [delivery-os](https://github.com/yimeng2026/delivery-os) | 横向基础设施 | Delivery OS: pilot charters, acceptance rece | success | 2026-12-15 | - |
-| [fyp109-map](https://github.com/yimeng2026/fyp109-map) | 横向基础设施 | 15th Five-Year Plan 109 projects: source-ver | success | 2026-12-15 | - |
-| [scholar-ip-kit](https://github.com/yimeng2026/scholar-ip-kit) | 横向基础设施 | Academic and IP dossier kit: literature, pri | success | 2026-12-15 | - |
+| [conformance-kit](https://github.com/yimeng2026/conformance-kit) | 横向基础设施 | Standards as code: cross-domain conformance  | success | 2026-12-24 | - |
+| [delivery-os](https://github.com/yimeng2026/delivery-os) | 横向基础设施 | Delivery OS: pilot charters, acceptance rece | success | 2026-12-24 | - |
+| [fyp109-map](https://github.com/yimeng2026/fyp109-map) | 横向基础设施 | 15th Five-Year Plan 109 projects: source-ver | success | 2026-12-24 | - |
+| [scholar-ip-kit](https://github.com/yimeng2026/scholar-ip-kit) | 横向基础设施 | Academic and IP dossier kit: literature, pri | success | 2026-12-22 | - |
 
 ## 生态与工具仓（非研究线）
 
