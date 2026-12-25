@@ -1,5 +1,15 @@
 [
  {
+  "repo": "YIMENGLAOSHI/CDSI",
+  "code": "生态",
+  "series": "生态",
+  "description": "Constraint-Driven Self-Organizing Intelligence — 柔性索网物理智能研究平台",
+  "title": "Constraint-Driven Self-Organizing Intelligence — 柔性索网物理智能研究平台",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
+  "patent": "-"
+ },
+ {
   "repo": "YIMENGLAOSHI/FLORA",
   "code": "生态",
   "series": "生态",
@@ -36,7 +46,7 @@
   "description": "AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件",
   "title": "AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -46,7 +56,7 @@
   "description": "Bloom Scores | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）| 千界花园",
   "title": "Bloom Scores | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -65,8 +75,8 @@
   "series": "横向基础设施",
   "description": "Standards as code: cross-domain conformance kits and evidence receipts",
   "title": "Standards as code: cross-domain conformance kits and evidence receipts",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -76,7 +86,7 @@
   "description": "Delivery OS: pilot charters, acceptance receipts and handover templates",
   "title": "Delivery OS: pilot charters, acceptance receipts and handover templates",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -85,8 +95,18 @@
   "series": "药品线",
   "description": "Drug line: reproducible evaluation and polypharmacy evidence layer",
   "title": "Drug line: reproducible evaluation and polypharmacy evidence layer",
-  "ci": "failure",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/evidence-schema",
+  "code": "生态",
+  "series": "生态",
+  "description": "YIMENGLAOSHI 生态 7 个业务仓证据格式的单一映射源：五级量表、SHA-256 快照、UPSTREAM 登记、八要素策略块、六维分评，以及 7/7 业务仓格式映射（bloombloomgarden 与 TOE-SYLVA 为低保真，带不可自动升级硬边界）。只放规范与校验器，不放业务代码。",
+  "title": "YIMENGLAOSHI 生态 7 个业务仓证据格式的单一映射源：五级量表、SHA-256 快照、UPSTREAM 登记、八要素策略块、六维分评，以及 7/7 业务仓格式映射（bloombloomgarden 与 TOE-SYLVA 为低保真，带不可自动升级硬边界）。只放规范与校验器，不放业务代码。",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -96,7 +116,7 @@
   "description": "VCIA: falsifiable third-party audit of virtual-cell models (CellGemma/State/scGPT/...) using matched-null + base-rate + pre-registered KILL. Builds ON Apache/MIT open models; does not clone them.",
   "title": "VCIA: falsifiable third-party audit of virtual-cell models (CellGemma/State/scGPT/...) using matched-null + base-rate + pre-registered KILL. Builds ON Apache/MIT open models; does not clone them.",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -116,7 +136,7 @@
   "description": "15th Five-Year Plan 109 projects: source-verified mission map and capability gaps",
   "title": "15th Five-Year Plan 109 projects: source-verified mission map and capability gaps",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -126,7 +146,7 @@
   "description": "Verifiable middleware between AI intent and the physical world: single-source contracts (evidence ladder, approval gates, R4), CapabilityManifest registry, adapter conformance checker, deterministic end-to-end benchmark flow (requirement -> IR -> IFC/DXF -> reconciliation -> ESTIMATE plan/quote -> sha256 capsule). Zero-dependency.",
   "title": "Verifiable middleware between AI intent and the physical world: single-source contracts (evidence ladder, approval gates, R4), CapabilityManifest registry, adapter conformance checker, deterministic end-to-end benchmark flow (requirement -> IR -> IFC/DXF -> reconciliation -> ESTIMATE plan/quote -> sha256 capsule). Zero-dependency.",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -135,8 +155,8 @@
   "series": "H",
   "description": "H11 | 冷归档介质成本-可靠性决策模型",
   "title": "冷归档介质成本-可靠性决策模型",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -146,7 +166,7 @@
   "description": "N3 | 公开文献主张审计试点 | 千界花园 N 系",
   "title": "公开文献主张审计试点",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -155,8 +175,8 @@
   "series": "J",
   "description": "J4 | 基率平原检查器（SID-F8 机械化） | 千界花园 J 系",
   "title": "基率平原检查器（SID-F8 机械化）",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -166,7 +186,7 @@
   "description": "H2 | 忆阻器仿真-实测对齐公开基准集",
   "title": "忆阻器仿真-实测对齐公开基准集",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "可立模板"
  },
  {
@@ -176,7 +196,7 @@
   "description": "M2 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、根因与修复，公开教学 | 千界花园 M 系",
   "title": "本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、根因与修复，公开教学",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -186,7 +206,7 @@
   "description": "CEA | 受控环境连续流生物制造迁移研究（平台总论+6领域迁移）| 千界花园",
   "title": "CEA | 受控环境连续流生物制造迁移研究（平台总论+6领域迁移）",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -196,7 +216,7 @@
   "description": "I2 | 引文-主张完整性核对器 | 千界花园 I 系",
   "title": "引文-主张完整性核对器",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -206,7 +226,7 @@
   "description": "K2 | LLM 评测污染检查器 | 千界花园 K 系",
   "title": "LLM 评测污染检查器",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "可立模板"
  },
  {
@@ -216,7 +236,7 @@
   "description": "跨线映射表：数据/判据/失效模式/契约在 27 条线之间的精确对应关系",
   "title": "跨线映射表：数据/判据/失效模式/契约在 27 条线之间的精确对应关系",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -225,8 +245,8 @@
   "series": "生态",
   "description": "端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计",
   "title": "端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -235,8 +255,8 @@
   "series": "P",
   "description": "P1-P6 | 自供能器件专利交底书（公开模板，账号不持权）| 千界花园",
   "title": "自供能器件专利交底书（公开模板，账号不持权）",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -256,7 +276,7 @@
   "description": "G1 复合封装便携存储样机：合成热源法迭代热结构 + 分级跌落 + 数据哈希校验；含 HAMR 采购验证工作包",
   "title": "复合封装便携存储样机：合成热源法迭代热结构 + 分级跌落 + 数据哈希校验；含 HAMR 采购验证工作包",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -266,7 +286,7 @@
   "description": "H1 | 忆阻器熵源/PUF 评估协议与判据（外协执行）",
   "title": "忆阻器熵源/PUF 评估协议与判据（外协执行）",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "可立模板"
  },
  {
@@ -286,7 +306,7 @@
   "description": "J5 | 可证伪声明格式（FCF）· 统一 schema | 千界花园 J 系",
   "title": "可证伪声明格式（FCF）· 统一 schema",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -296,7 +316,7 @@
   "description": "N1 | 24 条线可行性评分矩阵 | 千界花园 N 系",
   "title": "24 条线可行性评分矩阵",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -306,7 +326,7 @@
   "description": "J2 | 预测类主张零模型协议 | 千界花园 J 系",
   "title": "预测类主张零模型协议",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -316,7 +336,7 @@
   "description": "Absorbed FreeCAD-MCP surface (MIT upstream, vendored addon) under garden adapter contracts: two-stage discovery, write gates, sha256 receipts. Zero-dependency stdio MCP server.",
   "title": "Absorbed FreeCAD-MCP surface (MIT upstream, vendored addon) under garden adapter contracts: two-stage discovery, write gates, sha256 receipts. Zero-dependency stdio MCP server.",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -326,7 +346,7 @@
   "description": "H10 | 代理模型五维验收自动化器",
   "title": "代理模型五维验收自动化器",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "可立模板"
  },
  {
@@ -336,7 +356,7 @@
   "description": "J6 | 医学影像AI主张可证伪审计协议 | 千界花园 J 系",
   "title": "医学影像AI主张可证伪审计协议",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -346,7 +366,7 @@
   "description": "千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog",
   "title": "千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog",
   "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -356,7 +376,7 @@
   "description": "J3 | 数据泄露检查器 | 千界花园 J 系",
   "title": "数据泄露检查器",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "可立模板"
  },
  {
@@ -366,7 +386,7 @@
   "description": "I1 | 材料假设证伪流水线（FLORA 模式的材料推广） | 千界花园 I 系",
   "title": "材料假设证伪流水线（FLORA 模式的材料推广）",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "可立模板"
  },
  {
@@ -376,7 +396,7 @@
   "description": "J1 | 医学主张证伪协议（FLORA 模式的医学推广） | 千界花园 J 系",
   "title": "医学主张证伪协议（FLORA 模式的医学推广）",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -386,7 +406,7 @@
   "description": "G3 氧化物忆阻器模拟突触：形成窗口→统计状态数→保持与读干扰→STDP 判据与零对照→阵列串扰；仿真侧用 aihwkit/MemTorch 先行",
   "title": "氧化物忆阻器模拟突触：形成窗口→统计状态数→保持与读干扰→STDP 判据与零对照→阵列串扰；仿真侧用 aihwkit/MemTorch 先行",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -395,8 +415,8 @@
   "series": "K",
   "description": "K4 | 元审计调度器（审计其自我审计） | 千界花园 K 系",
   "title": "元审计调度器（审计其自我审计）",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -405,8 +425,8 @@
   "series": "H",
   "description": "H9 | 负结果与零模型公开登记库",
   "title": "负结果与零模型公开登记库",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -416,7 +436,7 @@
   "description": "G4 NV 量子辅助表征：校准线→正向模型→伪影分离→不可测清单；为 G2/G3 提供测量服务",
   "title": "NV 量子辅助表征：校准线→正向模型→伪影分离→不可测清单；为 G2/G3 提供测量服务",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -425,8 +445,8 @@
   "series": "生态",
   "description": "BIM-IR | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议 | 千界花园",
   "title": "BIM-IR | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -436,7 +456,7 @@
   "description": "N2 | 公开数据零模型实测 | 千界花园 N 系",
   "title": "公开数据零模型实测",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "可立模板"
  },
  {
@@ -446,7 +466,7 @@
   "description": "K1 | 优化/RL 主张的预算对齐对照协议 | 千界花园 K 系",
   "title": "优化/RL 主张的预算对齐对照协议",
   "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -455,8 +475,8 @@
   "series": "M",
   "description": "M1 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座 | 千界花园 M 系",
   "title": "预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -466,7 +486,7 @@
   "description": "I3 | 量子安全边缘部署决策模型 | 千界花园 I 系",
   "title": "量子安全边缘部署决策模型",
   "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "不立"
  },
  {
@@ -475,7 +495,7 @@
   "series": "生态",
   "description": "花园自身运营登记：34 仓状态机、依赖需求、可开工判定",
   "title": "花园自身运营登记：34 仓状态机、依赖需求、可开工判定",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },
@@ -495,8 +515,8 @@
   "series": "K",
   "description": "K3 | 仿真器保真度与 sim-to-real 差距量化协议 | 千界花园 K 系",
   "title": "仿真器保真度与 sim-to-real 差距量化协议",
-  "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "可立模板"
  },
  {
@@ -505,7 +525,7 @@
   "series": "生态",
   "description": "工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论",
   "title": "工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },
@@ -515,8 +535,8 @@
   "series": "I",
   "description": "I6 | 符号回归（SINDy）的代理数据零模型对照协议 | 千界花园 I 系",
   "title": "符号回归（SINDy）的代理数据零模型对照协议",
-  "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "可立方法模板"
  },
  {
@@ -525,8 +545,8 @@
   "series": "G",
   "description": "G0 阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部花园研究线的公共契约层",
   "title": "阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部花园研究线的公共契约层",
-  "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -535,8 +555,8 @@
   "series": "G",
   "description": "G5 前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园研究线",
   "title": "前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园研究线",
-  "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -546,7 +566,7 @@
   "description": "领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板",
   "title": "领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -555,8 +575,8 @@
   "series": "G",
   "description": "G2 VO₂ 动态开关：电触发 vs 热触发三项判别；薄膜基线→器件→循环失效，逐段阶段门",
   "title": "VO₂ 动态开关：电触发 vs 热触发三项判别；薄膜基线→器件→循环失效，逐段阶段门",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -575,7 +595,7 @@
   "series": "M",
   "description": "M3 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定 | 千界花园 M 系",
   "title": "SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },
@@ -610,12 +630,182 @@
   "patent": "-"
  },
  {
+  "repo": "YIMENGLAOSHI/petro-bio-platform",
+  "code": "生态",
+  "series": "生态",
+  "description": "糖/呋喃/油脂平台分子 PLA/PHA/FDCA/HMF 基准",
+  "title": "糖/呋喃/油脂平台分子 PLA/PHA/FDCA/HMF 基准",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-co2-utilization",
+  "code": "生态",
+  "series": "生态",
+  "description": "CO2→甲醇/C2+醇/烯烃 开放数据+统一测试标准+TEA",
+  "title": "CO2→甲醇/C2+醇/烯烃 开放数据+统一测试标准+TEA",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-crosswalk",
+  "code": "生态",
+  "series": "生态",
+  "description": "P系·六轴×多平台×产品映射+SID-F*失效模式表",
+  "title": "P系·六轴×多平台×产品映射+SID-F*失效模式表",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-dac-cu",
+  "code": "生态",
+  "series": "生态",
+  "description": "DAC→燃料/化学品(DACCU)真实产业链+成本模型",
+  "title": "DAC→燃料/化学品(DACCU)真实产业链+成本模型",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-geothermal",
+  "code": "生态",
+  "series": "生态",
+  "description": "地热梯级利用/EGS 工程基准+选址判据",
+  "title": "地热梯级利用/EGS 工程基准+选址判据",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-green-h2-nh3",
+  "code": "生态",
+  "series": "生态",
+  "description": "绿氢/绿氨 产业基准+可复用核算(复用为主)",
+  "title": "绿氢/绿氨 产业基准+可复用核算(复用为主)",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-index",
+  "code": "生态",
+  "series": "生态",
+  "description": "P系·全线索目录(从repos.csv自动生成)",
+  "title": "P系·全线索目录(从repos.csv自动生成)",
+  "ci": "unknown",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-lignin-aromatics",
+  "code": "生态",
+  "series": "生态",
+  "description": "木质素→BTX/酚/PTA 解聚催化剂+单体分离基准+TEA(产业空白)",
+  "title": "木质素→BTX/酚/PTA 解聚催化剂+单体分离基准+TEA(产业空白)",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-mda",
+  "code": "生态",
+  "series": "生态",
+  "description": "甲烷无氧芳构化 催化剂连续再生+动力学/寿命数据集",
+  "title": "甲烷无氧芳构化 催化剂连续再生+动力学/寿命数据集",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-mes-photosynthesis",
+  "code": "生态",
+  "series": "生态",
+  "description": "微生物电合成/人工光合 放大工程+电子-碳速率基准",
+  "title": "微生物电合成/人工光合 放大工程+电子-碳速率基准",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-metal-fuel",
+  "code": "生态",
+  "series": "生态",
+  "description": "金属燃料(铁/铝)闭环还原低碳工艺+LCA/TEA",
+  "title": "金属燃料(铁/铝)闭环还原低碳工艺+LCA/TEA",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-plastic-recycling",
+  "code": "生态",
+  "series": "生态",
+  "description": "废塑料热解油集中提质+质量规格+LCA",
+  "title": "废塑料热解油集中提质+质量规格+LCA",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-ptx-modeling",
+  "code": "生态",
+  "series": "生态",
+  "description": "Power-to-X 系统级建模+平准成本锚+可证伪判据(含可复算脚手架)",
+  "title": "Power-to-X 系统级建模+平准成本锚+可证伪判据(含可复算脚手架)",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-registry",
+  "code": "生态",
+  "series": "生态",
+  "description": "P系·石油替代线仓状态机+可开工判定(复用garden-registry列)",
+  "title": "P系·石油替代线仓状态机+可开工判定(复用garden-registry列)",
+  "ci": "unknown",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-saf",
+  "code": "生态",
+  "series": "生态",
+  "description": "可持续航空燃料多路线 LCA/TEA 对比",
+  "title": "可持续航空燃料多路线 LCA/TEA 对比",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/petro-templates",
+  "code": "生态",
+  "series": "生态",
+  "description": "P系·能源与化工域可fork全套模板(五级证据+SID-F*失效码)",
+  "title": "P系·能源与化工域可fork全套模板(五级证据+SID-F*失效码)",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
+  "patent": "-"
+ },
+ {
+  "repo": "YIMENGLAOSHI/ria-instruments",
+  "code": "生态",
+  "series": "生态",
+  "description": "RIA 审计复算脚本：产出 evidence-schema 中每个已发布数字的生成器，附锚点与已知陷阱（generate-don't-author）",
+  "title": "RIA 审计复算脚本：产出 evidence-schema 中每个已发布数字的生成器，附锚点与已知陷阱（generate-don't-author）",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
   "repo": "YIMENGLAOSHI/scale-origination-killtest",
   "code": "生态",
   "series": "生态",
   "description": "窄可证伪 pilot：把 TOE-SYLVA framework/09 的 M_W“涌现推导”判成拟合（Lean 无公理定理 + 可复算负对照）。MIT。",
   "title": "窄可证伪 pilot：把 TOE-SYLVA framework/09 的 M_W“涌现推导”判成拟合（Lean 无公理定理 + 可复算负对照）。MIT。",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },
@@ -625,8 +815,8 @@
   "series": "横向基础设施",
   "description": "Academic and IP dossier kit: literature, prior art, claims, evidence plans and patent landscape before code",
   "title": "Academic and IP dossier kit: literature, prior art, claims, evidence plans and patent landscape before code",
-  "ci": "success",
-  "pushed_at": "2026-12-24",
+  "ci": "unknown",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -640,12 +830,22 @@
   "patent": "-"
  },
  {
+  "repo": "YIMENGLAOSHI/sylva-compile-baseline",
+  "code": "生态",
+  "series": "生态",
+  "description": "Machine-verifiable compile baseline for the TOE-SYLVA Lean corpus: dependency wall, empty-file census, defect counts, real lake-build CI. Under Suspicion, reproducible.",
+  "title": "Machine-verifiable compile baseline for the TOE-SYLVA Lean corpus: dependency wall, empty-file census, defect counts, real lake-build CI. Under Suspicion, reproducible.",
+  "ci": "success",
+  "pushed_at": "2026-12-24",
+  "patent": "-"
+ },
+ {
   "repo": "YIMENGLAOSHI/sylva-ctia",
   "code": "生态",
   "series": "生态",
   "description": "CTIA - Clinical Trial Integrity Audit: falsifiable, confound-controlled, base-rate-aware trial auditing platform",
   "title": "CTIA - Clinical Trial Integrity Audit: falsifiable, confound-controlled, base-rate-aware trial auditing platform",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },
@@ -675,7 +875,7 @@
   "series": "生态",
   "description": "SFRA - Statistical Forensics Reliability Audit: falsifiable evaluation of GRIM/statcheck-style deterministic data-integrity forensics on retracted vs clean RCTs",
   "title": "SFRA - Statistical Forensics Reliability Audit: falsifiable evaluation of GRIM/statcheck-style deterministic data-integrity forensics on retracted vs clean RCTs",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },
@@ -715,7 +915,7 @@
   "series": "生态",
   "description": "城乡发展模式层级组合与城市群动态仿真：模型 + 全网实证验证与阈值修正（Myrdal-Hirschman / 新安江 / 撤点并校 / 收缩城市 / 韧性网络）",
   "title": "城乡发展模式层级组合与城市群动态仿真：模型 + 全网实证验证与阈值修正（Myrdal-Hirschman / 新安江 / 撤点并校 / 收缩城市 / 韧性网络）",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-24",
   "patent": "-"
  },
@@ -726,7 +926,7 @@
   "description": "一梦的研究门户：TOE-SYLVA → PFE 理论线，BloomBloomGarden 工程线与卫星仓索引、在线入口与当前阶段",
   "title": "一梦的研究门户：TOE-SYLVA → PFE 理论线，BloomBloomGarden 工程线与卫星仓索引、在线入口与当前阶段",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  }
 ]
