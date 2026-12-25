@@ -75,7 +75,7 @@
   "series": "横向基础设施",
   "description": "Standards as code: cross-domain conformance kits and evidence receipts",
   "title": "Standards as code: cross-domain conformance kits and evidence receipts",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-25",
   "patent": "-"
  },
@@ -155,7 +155,7 @@
   "series": "H",
   "description": "H11 | 冷归档介质成本-可靠性决策模型",
   "title": "冷归档介质成本-可靠性决策模型",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-25",
   "patent": "不立"
  },
@@ -175,7 +175,7 @@
   "series": "J",
   "description": "J4 | 基率平原检查器（SID-F8 机械化） | 千界花园 J 系",
   "title": "基率平原检查器（SID-F8 机械化）",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-25",
   "patent": "不立"
  },
@@ -245,7 +245,7 @@
   "series": "生态",
   "description": "端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计",
   "title": "端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-25",
   "patent": "-"
  },
@@ -255,7 +255,7 @@
   "series": "P",
   "description": "P1-P6 | 自供能器件专利交底书（公开模板，账号不持权）| 千界花园",
   "title": "自供能器件专利交底书（公开模板，账号不持权）",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-25",
   "patent": "不立"
  },
@@ -415,7 +415,7 @@
   "series": "K",
   "description": "K4 | 元审计调度器（审计其自我审计） | 千界花园 K 系",
   "title": "元审计调度器（审计其自我审计）",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-25",
   "patent": "不立"
  },
@@ -425,7 +425,7 @@
   "series": "H",
   "description": "H9 | 负结果与零模型公开登记库",
   "title": "负结果与零模型公开登记库",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-25",
   "patent": "不立"
  },
@@ -435,7 +435,7 @@
   "series": "G",
   "description": "G4 NV 量子辅助表征：校准线→正向模型→伪影分离→不可测清单；为 G2/G3 提供测量服务",
   "title": "NV 量子辅助表征：校准线→正向模型→伪影分离→不可测清单；为 G2/G3 提供测量服务",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-25",
   "patent": "-"
  },
@@ -455,7 +455,7 @@
   "series": "N",
   "description": "N2 | 公开数据零模型实测 | 千界花园 N 系",
   "title": "公开数据零模型实测",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-25",
   "patent": "可立模板"
  },
@@ -515,7 +515,7 @@
   "series": "K",
   "description": "K3 | 仿真器保真度与 sim-to-real 差距量化协议 | 千界花园 K 系",
   "title": "仿真器保真度与 sim-to-real 差距量化协议",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-25",
   "patent": "可立模板"
  },
@@ -535,7 +535,7 @@
   "series": "I",
   "description": "I6 | 符号回归（SINDy）的代理数据零模型对照协议 | 千界花园 I 系",
   "title": "符号回归（SINDy）的代理数据零模型对照协议",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-25",
   "patent": "可立方法模板"
  },
@@ -545,7 +545,7 @@
   "series": "G",
   "description": "G0 阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部花园研究线的公共契约层",
   "title": "阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部花园研究线的公共契约层",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-25",
   "patent": "-"
  },
@@ -555,7 +555,7 @@
   "series": "G",
   "description": "G5 前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园研究线",
   "title": "前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园研究线",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-25",
   "patent": "-"
  },
@@ -565,7 +565,7 @@
   "series": "生态",
   "description": "领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板",
   "title": "领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板",
-  "ci": "success",
+  "ci": "unknown",
   "pushed_at": "2026-12-25",
   "patent": "-"
  },
@@ -596,7 +596,7 @@
   "description": "M3 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定 | 千界花园 M 系",
   "title": "SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定",
   "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -695,8 +695,8 @@
   "series": "生态",
   "description": "P系·全线索目录(从repos.csv自动生成)",
   "title": "P系·全线索目录(从repos.csv自动生成)",
-  "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -756,7 +756,7 @@
   "description": "Power-to-X 系统级建模+平准成本锚+可证伪判据(含可复算脚手架)",
   "title": "Power-to-X 系统级建模+平准成本锚+可证伪判据(含可复算脚手架)",
   "ci": "success",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -765,8 +765,8 @@
   "series": "生态",
   "description": "P系·石油替代线仓状态机+可开工判定(复用garden-registry列)",
   "title": "P系·石油替代线仓状态机+可开工判定(复用garden-registry列)",
-  "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -805,8 +805,8 @@
   "series": "生态",
   "description": "窄可证伪 pilot：把 TOE-SYLVA framework/09 的 M_W“涌现推导”判成拟合（Lean 无公理定理 + 可复算负对照）。MIT。",
   "title": "窄可证伪 pilot：把 TOE-SYLVA framework/09 的 M_W“涌现推导”判成拟合（Lean 无公理定理 + 可复算负对照）。MIT。",
-  "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -815,7 +815,7 @@
   "series": "横向基础设施",
   "description": "Academic and IP dossier kit: literature, prior art, claims, evidence plans and patent landscape before code",
   "title": "Academic and IP dossier kit: literature, prior art, claims, evidence plans and patent landscape before code",
-  "ci": "unknown",
+  "ci": "success",
   "pushed_at": "2026-12-25",
   "patent": "-"
  },
@@ -845,8 +845,8 @@
   "series": "生态",
   "description": "CTIA - Clinical Trial Integrity Audit: falsifiable, confound-controlled, base-rate-aware trial auditing platform",
   "title": "CTIA - Clinical Trial Integrity Audit: falsifiable, confound-controlled, base-rate-aware trial auditing platform",
-  "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -875,8 +875,8 @@
   "series": "生态",
   "description": "SFRA - Statistical Forensics Reliability Audit: falsifiable evaluation of GRIM/statcheck-style deterministic data-integrity forensics on retracted vs clean RCTs",
   "title": "SFRA - Statistical Forensics Reliability Audit: falsifiable evaluation of GRIM/statcheck-style deterministic data-integrity forensics on retracted vs clean RCTs",
-  "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
@@ -915,8 +915,8 @@
   "series": "生态",
   "description": "城乡发展模式层级组合与城市群动态仿真：模型 + 全网实证验证与阈值修正（Myrdal-Hirschman / 新安江 / 撤点并校 / 收缩城市 / 韧性网络）",
   "title": "城乡发展模式层级组合与城市群动态仿真：模型 + 全网实证验证与阈值修正（Myrdal-Hirschman / 新安江 / 撤点并校 / 收缩城市 / 韧性网络）",
-  "ci": "unknown",
-  "pushed_at": "2026-12-24",
+  "ci": "success",
+  "pushed_at": "2026-12-25",
   "patent": "-"
  },
  {
