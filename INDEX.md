@@ -6,9 +6,9 @@
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [garden-enclosure](https://github.com/YIMENGLAOSHI/garden-enclosure) | G1 | 复合封装便携存储样机：合成热源法迭代热结构 + 分级跌落 + 数据哈希校验；含 HAMR | success | 2026-12-25 | - |
-| [garden-memristor](https://github.com/YIMENGLAOSHI/garden-memristor) | G3 | 氧化物忆阻器模拟突触：形成窗口→统计状态数→保持与读干扰→STDP 判据与零对照→阵列串 | success | 2026-12-25 | - |
-| [garden-nv-char](https://github.com/YIMENGLAOSHI/garden-nv-char) | G4 | NV 量子辅助表征：校准线→正向模型→伪影分离→不可测清单；为 G2/G3 提供测量服务 | unknown | 2026-12-25 | - |
+| [garden-enclosure](https://github.com/YIMENGLAOSHI/garden-enclosure) | G1 | 复合封装便携存储样机：合成热源法迭代热结构 + 分级跌落 + 数据哈希校验；含 HAMR | success | 2026-12-26 | - |
+| [garden-memristor](https://github.com/YIMENGLAOSHI/garden-memristor) | G3 | 氧化物忆阻器模拟突触：形成窗口→统计状态数→保持与读干扰→STDP 判据与零对照→阵列串 | success | 2026-12-26 | - |
+| [garden-nv-char](https://github.com/YIMENGLAOSHI/garden-nv-char) | G4 | NV 量子辅助表征：校准线→正向模型→伪影分离→不可测清单；为 G2/G3 提供测量服务 | success | 2026-12-26 | - |
 | [garden-stage-gate](https://github.com/YIMENGLAOSHI/garden-stage-gate) | G0 | 阶段门与数据纪律平台：预注册、阶段门评审、五态判定、append-only 台账——全部 | success | 2026-12-26 | - |
 | [garden-survey](https://github.com/YIMENGLAOSHI/garden-survey) | G5 | 前沿与开源复用调研：复用矩阵、GitHub 采纳清单、20 篇前沿论文跟踪；服务全部花园 | success | 2026-12-26 | - |
 | [garden-vo2](https://github.com/YIMENGLAOSHI/garden-vo2) | G2 | VO₂ 动态开关：电触发 vs 热触发三项判别；薄膜基线→器件→循环失效，逐段阶段门 | success | 2026-12-26 | - |
@@ -17,17 +17,17 @@
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [garden-archive-decision](https://github.com/YIMENGLAOSHI/garden-archive-decision) | H11 | 冷归档介质成本-可靠性决策模型 | success | 2026-12-25 | 不立 |
-| [garden-benchmark](https://github.com/YIMENGLAOSHI/garden-benchmark) | H2 | 忆阻器仿真-实测对齐公开基准集 | success | 2026-12-25 | 可立模板 |
-| [garden-entropy-protocol](https://github.com/YIMENGLAOSHI/garden-entropy-protocol) | H1 | 忆阻器熵源/PUF 评估协议与判据（外协执行） | unknown | 2026-12-26 | 可立模板 |
-| [garden-gatekeeper](https://github.com/YIMENGLAOSHI/garden-gatekeeper) | H10 | 代理模型五维验收自动化器 | success | 2026-12-25 | 可立模板 |
+| [garden-archive-decision](https://github.com/YIMENGLAOSHI/garden-archive-decision) | H11 | 冷归档介质成本-可靠性决策模型 | success | 2026-12-26 | 不立 |
+| [garden-benchmark](https://github.com/YIMENGLAOSHI/garden-benchmark) | H2 | 忆阻器仿真-实测对齐公开基准集 | success | 2026-12-26 | 可立模板 |
+| [garden-entropy-protocol](https://github.com/YIMENGLAOSHI/garden-entropy-protocol) | H1 | 忆阻器熵源/PUF 评估协议与判据（外协执行） | success | 2026-12-26 | 可立模板 |
+| [garden-gatekeeper](https://github.com/YIMENGLAOSHI/garden-gatekeeper) | H10 | 代理模型五维验收自动化器 | success | 2026-12-26 | 可立模板 |
 | [garden-null-registry](https://github.com/YIMENGLAOSHI/garden-null-registry) | H9 | 负结果与零模型公开登记库 | success | 2026-12-25 | 不立 |
 
 ## I 系 · 领域推广线（4）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [garden-claimcheck](https://github.com/YIMENGLAOSHI/garden-claimcheck) | I2 | 引文-主张完整性核对器 | success | 2026-12-25 | 不立 |
+| [garden-claimcheck](https://github.com/YIMENGLAOSHI/garden-claimcheck) | I2 | 引文-主张完整性核对器 | success | 2026-12-26 | 不立 |
 | [garden-matfalsify](https://github.com/YIMENGLAOSHI/garden-matfalsify) | I1 | 材料假设证伪流水线（FLORA 模式的材料推广） | success | 2026-12-26 | 可立模板 |
 | [garden-qsafe-edge](https://github.com/YIMENGLAOSHI/garden-qsafe-edge) | I3 | 量子安全边缘部署决策模型 | success | 2026-12-26 | 不立 |
 | [garden-sindy-null](https://github.com/YIMENGLAOSHI/garden-sindy-null) | I6 | 符号回归（SINDy）的代理数据零模型对照协议 | success | 2026-12-26 | 可立方法模板 |
@@ -36,27 +36,27 @@
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [garden-baserate](https://github.com/YIMENGLAOSHI/garden-baserate) | J4 | 基率平原检查器（SID-F8 机械化） | success | 2026-12-25 | 不立 |
-| [garden-fcf](https://github.com/YIMENGLAOSHI/garden-fcf) | J5 | 可证伪声明格式（FCF）· 统一 schema | success | 2026-12-25 | 不立 |
-| [garden-forecast-null](https://github.com/YIMENGLAOSHI/garden-forecast-null) | J2 | 预测类主张零模型协议 | success | 2026-12-25 | 不立 |
-| [garden-imaging-audit](https://github.com/YIMENGLAOSHI/garden-imaging-audit) | J6 | 医学影像AI主张可证伪审计协议 | unknown | 2026-12-25 | 不立 |
-| [garden-leakcheck](https://github.com/YIMENGLAOSHI/garden-leakcheck) | J3 | 数据泄露检查器 | success | 2026-12-25 | 可立模板 |
+| [garden-baserate](https://github.com/YIMENGLAOSHI/garden-baserate) | J4 | 基率平原检查器（SID-F8 机械化） | success | 2026-12-26 | 不立 |
+| [garden-fcf](https://github.com/YIMENGLAOSHI/garden-fcf) | J5 | 可证伪声明格式（FCF）· 统一 schema | success | 2026-12-26 | 不立 |
+| [garden-forecast-null](https://github.com/YIMENGLAOSHI/garden-forecast-null) | J2 | 预测类主张零模型协议 | success | 2026-12-26 | 不立 |
+| [garden-imaging-audit](https://github.com/YIMENGLAOSHI/garden-imaging-audit) | J6 | 医学影像AI主张可证伪审计协议 | success | 2026-12-26 | 不立 |
+| [garden-leakcheck](https://github.com/YIMENGLAOSHI/garden-leakcheck) | J3 | 数据泄露检查器 | success | 2026-12-26 | 可立模板 |
 | [garden-medfalsify](https://github.com/YIMENGLAOSHI/garden-medfalsify) | J1 | 医学主张证伪协议（FLORA 模式的医学推广） | success | 2026-12-26 | 不立 |
 
 ## K 系 · 对照/污染/差距/元审计（4）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [garden-contamination](https://github.com/YIMENGLAOSHI/garden-contamination) | K2 | LLM 评测污染检查器 | success | 2026-12-26 | 可立模板 |
+| [garden-contamination](https://github.com/YIMENGLAOSHI/garden-contamination) | K2 | LLM 评测污染检查器 | success | 2026-12-28 | 可立模板 |
 | [garden-meta-audit](https://github.com/YIMENGLAOSHI/garden-meta-audit) | K4 | 元审计调度器（审计其自我审计） | success | 2026-12-26 | 不立 |
-| [garden-opt-baseline](https://github.com/YIMENGLAOSHI/garden-opt-baseline) | K1 | 优化/RL 主张的预算对齐对照协议 | unknown | 2026-12-25 | 不立 |
-| [garden-sim2real](https://github.com/YIMENGLAOSHI/garden-sim2real) | K3 | 仿真器保真度与 sim-to-real 差距量化协议 | unknown | 2026-12-26 | 可立模板 |
+| [garden-opt-baseline](https://github.com/YIMENGLAOSHI/garden-opt-baseline) | K1 | 优化/RL 主张的预算对齐对照协议 | success | 2026-12-26 | 不立 |
+| [garden-sim2real](https://github.com/YIMENGLAOSHI/garden-sim2real) | K3 | 仿真器保真度与 sim-to-real 差距量化协议 | success | 2026-12-26 | 可立模板 |
 
 ## M 系 · 方法/公共底座线（3）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [garden-cases](https://github.com/YIMENGLAOSHI/garden-cases) | M2 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、 | success | 2026-12-25 | - |
+| [garden-cases](https://github.com/YIMENGLAOSHI/garden-cases) | M2 | 本会话真实犯过的每一个错（假绿/口径混用/仪器 bug/过度更正/引述失真）的完整经过、 | success | 2026-12-26 | - |
 | [garden-pipeline](https://github.com/YIMENGLAOSHI/garden-pipeline) | M1 | 预注册→实验→零模型→五态→null 登记→元审计，一条命令串完 24 条线的公共底座 | success | 2026-12-26 | - |
 | [garden-xai-falsify](https://github.com/YIMENGLAOSHI/garden-xai-falsify) | M3 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否 | success | 2026-12-26 | - |
 
@@ -64,7 +64,7 @@
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [garden-audit-live](https://github.com/YIMENGLAOSHI/garden-audit-live) | N3 | 公开文献主张审计试点 | success | 2026-12-25 | 不立 |
+| [garden-audit-live](https://github.com/YIMENGLAOSHI/garden-audit-live) | N3 | 公开文献主张审计试点 | success | 2026-12-26 | 不立 |
 | [garden-feasibility](https://github.com/YIMENGLAOSHI/garden-feasibility) | N1 | 24 条线可行性评分矩阵 | success | 2026-12-26 | 不立 |
 | [garden-opendata-test](https://github.com/YIMENGLAOSHI/garden-opendata-test) | N2 | 公开数据零模型实测 | success | 2026-12-26 | 可立模板 |
 
@@ -78,13 +78,13 @@
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [drug-line](https://github.com/YIMENGLAOSHI/drug-line) | 药品线 | Drug line: reproducible evaluation and polyp | success | 2026-12-26 | - |
+| [drug-line](https://github.com/YIMENGLAOSHI/drug-line) | 药品线 | Drug line: reproducible evaluation and polyp | success | 2026-12-27 | - |
 
 ## 横向基础设施（4）
 
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
-| [conformance-kit](https://github.com/YIMENGLAOSHI/conformance-kit) | 横向基础设施 | Standards as code: cross-domain conformance  | success | 2026-12-26 | - |
+| [conformance-kit](https://github.com/YIMENGLAOSHI/conformance-kit) | 横向基础设施 | Standards as code: cross-domain conformance  | success | 2026-12-28 | - |
 | [delivery-os](https://github.com/YIMENGLAOSHI/delivery-os) | 横向基础设施 | Delivery OS: pilot charters, acceptance rece | success | 2026-12-26 | - |
 | [fyp109-map](https://github.com/YIMENGLAOSHI/fyp109-map) | 横向基础设施 | 15th Five-Year Plan 109 projects: source-ver | success | 2026-12-26 | - |
 | [scholar-ip-kit](https://github.com/YIMENGLAOSHI/scholar-ip-kit) | 横向基础设施 | Academic and IP dossier kit: literature, pri | success | 2026-12-26 | - |
@@ -94,25 +94,25 @@
 | 仓库 | 编号 | 定位 | CI | 最近推送 | 专利判定 |
 |---|---|---|---|---|---|
 | [CDSI](https://github.com/YIMENGLAOSHI/CDSI) | 生态 | Constraint-Driven Self-Organizing Intelligen | success | 2026-12-25 | - |
-| [FLORA](https://github.com/YIMENGLAOSHI/FLORA) | 生态 | FLORA · Language-Prior Guided Biomolecular S | unknown | 2026-12-25 | - |
+| [FLORA](https://github.com/YIMENGLAOSHI/FLORA) | 生态 | FLORA · Language-Prior Guided Biomolecular S | success | 2026-12-28 | - |
 | [PFE](https://github.com/YIMENGLAOSHI/PFE) | 生态 | PFE（Precision Fitting Engineering，精密拟合工程）是 T | unknown | 2026-12-25 | - |
-| [TOE-SYLVA](https://github.com/YIMENGLAOSHI/TOE-SYLVA) | 生态 | 可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构 | unknown | 2026-12-26 | - |
-| [YIMENGLAOSHI](https://github.com/YIMENGLAOSHI/YIMENGLAOSHI) | 生态 | 一梦的研究门户：TOE-SYLVA → PFE 理论线，BloomBloomGarden | success | 2026-12-26 | - |
-| [ai-capsule](https://github.com/YIMENGLAOSHI/ai-capsule) | 生态 | AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件 | success | 2026-12-25 | - |
+| [TOE-SYLVA](https://github.com/YIMENGLAOSHI/TOE-SYLVA) | 生态 | 可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构 | success | 2026-12-27 | - |
+| [YIMENGLAOSHI](https://github.com/YIMENGLAOSHI/YIMENGLAOSHI) | 生态 | 一梦的研究门户：TOE-SYLVA → PFE 理论线，BloomBloomGarden | failure | 2026-12-26 | - |
+| [ai-capsule](https://github.com/YIMENGLAOSHI/ai-capsule) | 生态 | AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件 | success | 2026-12-26 | - |
 | [bloom-scores](https://github.com/YIMENGLAOSHI/bloom-scores) | 生态 | Bloom Scores \| 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另 | success | 2026-12-26 | - |
-| [bloombloomgarden](https://github.com/YIMENGLAOSHI/bloombloomgarden) | 生态 | 千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提 | unknown | 2026-12-26 | - |
+| [bloombloomgarden](https://github.com/YIMENGLAOSHI/bloombloomgarden) | 生态 | 千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提 | success | 2026-12-27 | - |
 | [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) | 生态 | YIMENGLAOSHI 生态 7 个业务仓证据格式的单一映射源：五级量表、SHA-25 | success | 2026-12-26 | - |
 | [flora-vcell-audit](https://github.com/YIMENGLAOSHI/flora-vcell-audit) | 生态 | VCIA: falsifiable third-party audit of virtu | success | 2026-12-26 | - |
 | [frontier-breakthrough](https://github.com/YIMENGLAOSHI/frontier-breakthrough) | 生态 | 前沿共生计划：全球 AI for Science 项目目录、证据分级、互补协作与可复现验 | failure | 2026-12-25 | - |
 | [garden-adapter-core](https://github.com/YIMENGLAOSHI/garden-adapter-core) | 生态 | Verifiable middleware between AI intent and  | success | 2026-12-25 | - |
-| [garden-cea](https://github.com/YIMENGLAOSHI/garden-cea) | 生态 | CEA \| 受控环境连续流生物制造迁移研究（平台总论+6领域迁移） | success | 2026-12-25 | 不立 |
-| [garden-crosswalk](https://github.com/YIMENGLAOSHI/garden-crosswalk) | 生态 | 跨线映射表：数据/判据/失效模式/契约在 27 条线之间的精确对应关系 | success | 2026-12-25 | - |
-| [garden-demo](https://github.com/YIMENGLAOSHI/garden-demo) | 生态 | 端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计 | success | 2026-12-25 | - |
+| [garden-cea](https://github.com/YIMENGLAOSHI/garden-cea) | 生态 | CEA \| 受控环境连续流生物制造迁移研究（平台总论+6领域迁移） | success | 2026-12-26 | 不立 |
+| [garden-crosswalk](https://github.com/YIMENGLAOSHI/garden-crosswalk) | 生态 | 跨线映射表：数据/判据/失效模式/契约在 27 条线之间的精确对应关系 | success | 2026-12-26 | - |
+| [garden-demo](https://github.com/YIMENGLAOSHI/garden-demo) | 生态 | 端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计 | success | 2026-12-26 | - |
 | [garden-ecosystem](https://github.com/YIMENGLAOSHI/garden-ecosystem) | 生态 | Auditable offline-first reliability, world-s | unknown | 2026-12-25 | - |
 | [garden-evidence-chain](https://github.com/YIMENGLAOSHI/garden-evidence-chain) | 生态 | 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 | unknown | 2026-12-25 | - |
 | [garden-freecad-adapter](https://github.com/YIMENGLAOSHI/garden-freecad-adapter) | 生态 | Absorbed FreeCAD-MCP surface (MIT upstream,  | success | 2026-12-25 | - |
 | [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 生态 | 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 \| auto-gener | unknown | 2026-12-26 | - |
-| [garden-openbim-adapter](https://github.com/YIMENGLAOSHI/garden-openbim-adapter) | 生态 | BIM-IR \| 一语义核+分层后端（Revit API/IFC/Speckle）+ 往 | unknown | 2026-12-26 | - |
+| [garden-openbim-adapter](https://github.com/YIMENGLAOSHI/garden-openbim-adapter) | 生态 | BIM-IR \| 一语义核+分层后端（Revit API/IFC/Speckle）+ 往 | success | 2026-12-26 | - |
 | [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry) | 生态 | 花园自身运营登记：34 仓状态机、依赖需求、可开工判定 | success | 2026-12-26 | - |
 | [garden-self-audit](https://github.com/YIMENGLAOSHI/garden-self-audit) | 生态 | 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 | unknown | 2026-12-25 | - |
 | [garden-simulator](https://github.com/YIMENGLAOSHI/garden-simulator) | 生态 | 工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现 | success | 2026-12-26 | - |
@@ -134,7 +134,7 @@
 | [petro-metal-fuel](https://github.com/YIMENGLAOSHI/petro-metal-fuel) | 生态 | 金属燃料(铁/铝)闭环还原低碳工艺+LCA/TEA | success | 2026-12-26 | - |
 | [petro-plastic-recycling](https://github.com/YIMENGLAOSHI/petro-plastic-recycling) | 生态 | 废塑料热解油集中提质+质量规格+LCA | success | 2026-12-26 | - |
 | [petro-ptx-modeling](https://github.com/YIMENGLAOSHI/petro-ptx-modeling) | 生态 | Power-to-X 系统级建模+平准成本锚+可证伪判据(含可复算脚手架) | success | 2026-12-26 | - |
-| [petro-registry](https://github.com/YIMENGLAOSHI/petro-registry) | 生态 | P系·石油替代线仓状态机+可开工判定(复用garden-registry列) | success | 2026-12-25 | - |
+| [petro-registry](https://github.com/YIMENGLAOSHI/petro-registry) | 生态 | P系·石油替代线仓状态机+可开工判定(复用garden-registry列) | success | 2026-12-26 | - |
 | [petro-saf](https://github.com/YIMENGLAOSHI/petro-saf) | 生态 | 可持续航空燃料多路线 LCA/TEA 对比 | success | 2026-12-26 | - |
 | [petro-templates](https://github.com/YIMENGLAOSHI/petro-templates) | 生态 | P系·能源与化工域可fork全套模板(五级证据+SID-F*失效码) | success | 2026-12-25 | - |
 | [ria-instruments](https://github.com/YIMENGLAOSHI/ria-instruments) | 生态 | RIA 审计复算脚本：产出 evidence-schema 中每个已发布数字的生成器，附 | success | 2026-12-26 | - |
@@ -153,13 +153,13 @@
 ## 生态与工具仓（非研究线）
 
 - [CDSI](https://github.com/YIMENGLAOSHI/CDSI) — Constraint-Driven Self-Organizing Intelligence — 柔性索网物理智能研究平（CI=success）
-- [FLORA](https://github.com/YIMENGLAOSHI/FLORA) — FLORA · Language-Prior Guided Biomolecular Sampling (LPG-BS)（CI=unknown）
+- [FLORA](https://github.com/YIMENGLAOSHI/FLORA) — FLORA · Language-Prior Guided Biomolecular Sampling (LPG-BS)（CI=success）
 - [PFE](https://github.com/YIMENGLAOSHI/PFE) — PFE（Precision Fitting Engineering，精密拟合工程）是 TOE-SYLVA 中为代理模型（（CI=unknown）
-- [TOE-SYLVA](https://github.com/YIMENGLAOSHI/TOE-SYLVA) — 可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。（CI=unknown）
-- [YIMENGLAOSHI](https://github.com/YIMENGLAOSHI/YIMENGLAOSHI) — 一梦的研究门户：TOE-SYLVA → PFE 理论线，BloomBloomGarden 工程线与卫星仓索引、在线入口与（CI=success）
+- [TOE-SYLVA](https://github.com/YIMENGLAOSHI/TOE-SYLVA) — 可审查的数学物理与形式化研究工程：以明确模型、机器证明、数值计算与证据治理研究跨尺度结构；不宣称已完成万物理论。（CI=success）
+- [YIMENGLAOSHI](https://github.com/YIMENGLAOSHI/YIMENGLAOSHI) — 一梦的研究门户：TOE-SYLVA → PFE 理论线，BloomBloomGarden 工程线与卫星仓索引、在线入口与（CI=failure）
 - [ai-capsule](https://github.com/YIMENGLAOSHI/ai-capsule) — AI 产物复现胶囊：把生成配方、事实源、判据锚点与产物哈希封成可验证、可重放的交付件（CI=success）
 - [bloom-scores](https://github.com/YIMENGLAOSHI/bloom-scores) — Bloom Scores | 十四套件乐谱工程源（MIDI+总谱PDF+制作报告；母带另存）（CI=success）
-- [bloombloomgarden](https://github.com/YIMENGLAOSHI/bloombloomgarden) — 千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提供 Next.js 研究 API（CI=unknown）
+- [bloombloomgarden](https://github.com/YIMENGLAOSHI/bloombloomgarden) — 千界花园（BloomBloomGarden）：Kimi 驱动的无界面研究工程控制系统，提供 Next.js 研究 API（CI=success）
 - [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) — YIMENGLAOSHI 生态 7 个业务仓证据格式的单一映射源：五级量表、SHA-256 快照、UPSTREAM 登记（CI=success）
 - [flora-vcell-audit](https://github.com/YIMENGLAOSHI/flora-vcell-audit) — VCIA: falsifiable third-party audit of virtual-cell models (（CI=success）
 - [frontier-breakthrough](https://github.com/YIMENGLAOSHI/frontier-breakthrough) — 前沿共生计划：全球 AI for Science 项目目录、证据分级、互补协作与可复现验证。（CI=failure）
@@ -171,7 +171,7 @@
 - [garden-evidence-chain](https://github.com/YIMENGLAOSHI/garden-evidence-chain) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=unknown）
 - [garden-freecad-adapter](https://github.com/YIMENGLAOSHI/garden-freecad-adapter) — Absorbed FreeCAD-MCP surface (MIT upstream, vendored addon) （CI=success）
 - [garden-index](https://github.com/YIMENGLAOSHI/garden-index) — 千界花园全花园目录（自动生成）：24 条研究线/公共品线的入口 | auto-generated catalog（CI=unknown）
-- [garden-openbim-adapter](https://github.com/YIMENGLAOSHI/garden-openbim-adapter) — BIM-IR | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议（CI=unknown）
+- [garden-openbim-adapter](https://github.com/YIMENGLAOSHI/garden-openbim-adapter) — BIM-IR | 一语义核+分层后端（Revit API/IFC/Speckle）+ 往返一致审计协议（CI=success）
 - [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry) — 花园自身运营登记：34 仓状态机、依赖需求、可开工判定（CI=success）
 - [garden-self-audit](https://github.com/YIMENGLAOSHI/garden-self-audit) — 已合并至 garden-registry（三仓 Jaccard=1.00 同构，数据分析 2026-12-11）（CI=unknown）
 - [garden-simulator](https://github.com/YIMENGLAOSHI/garden-simulator) — 工程相互作用模拟器：把花园各线当节点，用依赖/契约/冗余/失效传播/资源博弈规则推导涌现结论（CI=success）
