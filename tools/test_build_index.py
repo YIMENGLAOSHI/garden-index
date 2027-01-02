@@ -53,7 +53,7 @@ class BuildIndexTests(unittest.TestCase):
 
     def test_missing_repository_page_is_reported(self):
         def mocked_get(url, token=None):
-            if "page=1" in url:
+            if url.endswith("page=1"):
                 return [{"name": "repo-%d" % i} for i in range(100)]
             return None
 
