@@ -284,8 +284,10 @@ def offline_check(out, owner):
             raise SystemExit("index.json 快照 owner 与当前 owner 不一致")
         if metadata.get("repo_count") != len(rows):
             raise SystemExit("index.json 快照 repo_count 与仓库条数不一致")
-        if metadata.get("rows_sha256") != rows_hash(rows):
-            raise SystemExit("index.json 快照 SHA-256 校验失败")
+        actual_hash = rows_hash(rows)
+        if metadata.get("rows_sha256") != actual_hash:
+            raise SystemExit("index.json 快照 SHA-256 校验失败（记录值：%s；计算值：%s）" %
+                             (metadata.get("rows_sha256"), actual_hash))
         for key in ("source", "scope"):
             if not isinstance(metadata.get(key), str) or not metadata[key].strip():
                 raise SystemExit("index.json 快照缺少有效的 metadata.%s" % key)
