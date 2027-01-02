@@ -14,6 +14,8 @@ jobs:
         with: {python-version: '3.11'}
       - name: python compile
         run: python -m compileall -q tools
+      - name: index builder unit tests (offline)
+        run: python -m unittest discover -s tools -p 'test_*.py'
       - name: index artifacts integrity
         run: |
           python - <<'PY'

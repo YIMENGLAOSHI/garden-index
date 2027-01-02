@@ -23,6 +23,8 @@
 import argparse
 import base64
 import collections
+import datetime
+import hashlib
 import json
 import os
 import re
@@ -46,6 +48,23 @@ NAMED_GROUPS = {"drug-line": "药品线",
                 "delivery-os": "横向基础设施",
                 "fyp109-map": "横向基础设施",
                 "scholar-ip-kit": "横向基础设施"}
+SNAPSHOT_SCOPE = ("public garden* repositories, public repositories with the "
+                  "qianjie-garden topic, and configured named repositories")
+
+
+def rows_hash(rows):
+    payload = json.dumps(rows, ensure_ascii=False, sort_keys=True,
+                         separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(payload).hexdigest()
+
+
+def snapshot_metadata(rows, owner, source="GitHub REST API", generated_at=None):
+    if generated_at is None:
+        generated_at = (datetime.datetime.now(datetime.timezone.utc)
+                        .replace(microsecond=0).isoformat().replace("+00:00", "Z"))
+    return {"source": source, "owner": owner, "scope": SNAPSHOT_SCOPE,
+            "generated_at": generated_at, "repo_count": len(rows),
+            "rows_sha256": rows_hash(rows)}
 
 
 def _get(url, token=None):
@@ -85,6 +104,12 @@ def fetch_rows(owner, token):
     repos, page = [], 1
     while True:
         batch = _get("%s/users/%s/repos?per_page=100&page=%d" % (API, owner, page), token)
+        if batch is None:
+            if page == 1:
+                break
+            raise SystemExit("GitHub 仓库列表第 %d 页返回缺失，未写入索引快照" % page)
+        if not isinstance(batch, list):
+            raise SystemExit("GitHub 仓库列表第 %d 页格式无效，未写入索引快照" % page)
         if not batch:
             break
         repos += batch
@@ -110,9 +135,16 @@ def fetch_rows(owner, token):
     def _in_family(r):
         try:
             t = _get("%s/repos/%s/%s/topics" % (API, owner, r["name"]), token)
-            return "qianjie-garden" in (t or {}).get("names", [])
-        except Exception:
-            return False
+        except SystemExit as e:
+            raise SystemExit("无法读取 %s/%s 的 topics；家族范围无法确认，"
+                             "未写入索引快照：%s" % (owner, r["name"], e))
+        except Exception as e:
+            raise SystemExit("无法读取 %s/%s 的 topics；家族范围无法确认，"
+                             "未写入索引快照：%s" % (owner, r["name"], e))
+        if not isinstance(t, dict) or not isinstance(t.get("names"), list):
+            raise SystemExit("无法读取 %s/%s 的 topics（API 返回缺失或格式无效）；"
+                             "家族范围无法确认，未写入索引快照" % (owner, r["name"]))
+        return "qianjie-garden" in t["names"]
     extra = [r for r in repos_all if r["name"] not in {x["name"] for x in repos} and _in_family(r)]
     repos += extra
     have = {r["name"] for r in repos}
@@ -141,35 +173,61 @@ def fetch_rows(owner, token):
         sha_r = _get("%s/repos/%s/%s/git/ref/heads/%s" % (API, owner, r["name"],
                                                           r["default_branch"]), token)
         ci = "unknown"
-        try:
-            sha = sha_r["object"]["sha"]
-            cr = _get("%s/repos/%s/%s/commits/%s/check-runs" % (API, owner, r["name"], sha),
-                      token)
-            runs = cr.get("check_runs", [])
-            if runs and all(c["status"] == "completed" for c in runs):
-                ci = "success" if all(c["conclusion"] == "success" for c in runs) else "failure"
-        except Exception:
-            pass
+        missing_data = []
+        if sha_r is None:
+            missing_data.append("default_branch_ref")
+        elif not isinstance(sha_r, dict):
+            raise SystemExit("branch ref API 返回格式无效：%s/%s" % (owner, r["name"]))
+        else:
+            sha = (sha_r.get("object") or {}).get("sha")
+            if not sha:
+                missing_data.append("default_branch_sha")
+            else:
+                cr = _get("%s/repos/%s/%s/commits/%s/check-runs" % (API, owner, r["name"], sha),
+                          token)
+                if cr is None:
+                    missing_data.append("check_runs")
+                elif not isinstance(cr, dict) or not isinstance(cr.get("check_runs"), list):
+                    raise SystemExit("check-runs API 返回格式无效：%s/%s" % (owner, r["name"]))
+                else:
+                    runs = cr["check_runs"]
+                    if any(not isinstance(c, dict) or "status" not in c for c in runs):
+                        raise SystemExit("check-runs API 数据不完整：%s/%s" % (owner, r["name"]))
+                    if runs and all(c["status"] == "completed" for c in runs):
+                        if any("conclusion" not in c for c in runs):
+                            raise SystemExit("check-runs API 缺少 conclusion：%s/%s" %
+                                             (owner, r["name"]))
+                        ci = ("success" if all(c["conclusion"] == "success" for c in runs)
+                              else "failure")
         # 专利判定
         patent = "-"
+        patent_documents_found = False
         for cand in ["patents/专利模板说明.md", "patents/不立专利说明.md"]:
             t = _get("%s/repos/%s/%s/contents/%s" % (API, owner, r["name"],
                                                      urllib.parse.quote(cand, safe="")), token)
             if t is None:
                 continue
+            patent_documents_found = True
+            if not isinstance(t, dict) or not isinstance(t.get("content"), str):
+                raise SystemExit("专利说明 API 返回格式无效：%s/%s/%s" %
+                                 (owner, r["name"], cand))
             try:
-                txt = base64.b64decode(t.get("content", "") or "").decode("utf-8", "replace")
-                for line in txt.splitlines():
-                    if line.startswith("**判定"):
-                        patent = line.replace("**", "").replace("判定：", "")[:40]
-                        break
-            except Exception:
-                pass
+                txt = base64.b64decode(t["content"], validate=True).decode("utf-8", "replace")
+            except (ValueError, TypeError) as e:
+                raise SystemExit("无法解码专利说明：%s/%s/%s：%s" %
+                                 (owner, r["name"], cand, e))
+            for line in txt.splitlines():
+                if line.startswith("**判定"):
+                    patent = line.replace("**", "").replace("判定：", "")[:40]
+                    break
             if patent != "-":
                 break
+        if not patent_documents_found:
+            missing_data.append("patent_documents")
         rows.append({"repo": "%s/%s" % (owner, r["name"]), "code": code or series,
                      "series": series, "description": desc, "title": title, "ci": ci,
-                     "pushed_at": (r.get("pushed_at") or "")[:10], "patent": patent})
+                     "pushed_at": (r.get("pushed_at") or "")[:10], "patent": patent,
+                     "missing_data": missing_data})
     return rows
 
 
@@ -207,12 +265,40 @@ def render(rows, owner):
 
 def summary(rows):
     return json.dumps({"repos": len(rows),
-                       "by_series": {s: sum(1 for r in rows if r["series"] == s) for s in ORDER}},
+                       "by_series": {s: sum(1 for r in rows if r["series"] == s) for s in ORDER},
+                       "incomplete": [{"repo": r["repo"], "missing_data": r["missing_data"]}
+                                      for r in rows if r.get("missing_data")]},
                       ensure_ascii=False)
 
 
 def offline_check(out, owner):
-    rows = json.load(open(os.path.join(out, "index.json"), encoding="utf-8"))
+    snapshot = json.load(open(os.path.join(out, "index.json"), encoding="utf-8"))
+    if isinstance(snapshot, list):
+        rows = snapshot
+    elif isinstance(snapshot, dict):
+        metadata = snapshot.get("metadata")
+        rows = snapshot.get("repos")
+        if not isinstance(metadata, dict) or not isinstance(rows, list):
+            raise SystemExit("index.json 快照格式无效：需要 metadata 与 repos")
+        if metadata.get("owner") != owner:
+            raise SystemExit("index.json 快照 owner 与当前 owner 不一致")
+        if metadata.get("repo_count") != len(rows):
+            raise SystemExit("index.json 快照 repo_count 与仓库条数不一致")
+        if metadata.get("rows_sha256") != rows_hash(rows):
+            raise SystemExit("index.json 快照 SHA-256 校验失败")
+        for key in ("source", "scope"):
+            if not isinstance(metadata.get(key), str) or not metadata[key].strip():
+                raise SystemExit("index.json 快照缺少有效的 metadata.%s" % key)
+        generated_at = metadata.get("generated_at")
+        if generated_at is not None:
+            if not isinstance(generated_at, str):
+                raise SystemExit("index.json 快照 metadata.generated_at 格式无效")
+            try:
+                datetime.datetime.fromisoformat(generated_at.replace("Z", "+00:00"))
+            except ValueError:
+                raise SystemExit("index.json 快照 metadata.generated_at 不是 ISO 8601 时间")
+    else:
+        raise SystemExit("index.json 快照格式无效：预期对象或旧版数组")
     if not rows:
         raise SystemExit("index.json 快照为空")
     names = [r["repo"] for r in rows]
@@ -267,11 +353,12 @@ def main():
         offline_check(a.out, owner)
         return
 
-    rows = fetch_rows(a.owner, a.token)
+    rows = fetch_rows(owner, a.token)
     with open(os.path.join(a.out, "INDEX.md"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(render(rows, a.owner))
+        f.write(render(rows, owner))
     with open(os.path.join(a.out, "index.json"), "w", encoding="utf-8") as f:
-        json.dump(rows, f, ensure_ascii=False, indent=1)
+        json.dump({"metadata": snapshot_metadata(rows, owner), "repos": rows},
+                  f, ensure_ascii=False, indent=1)
     print(summary(rows))
 
 
